@@ -1,0 +1,14 @@
+{
+  "id": "levothyroxine",
+  "display_name": "Baseline medication: levothyroxine",
+  "description": "Use of levothyroxine at screening (coded from the free-text medication list in the online/phone pre-screening survey; 1 = yes, 0 = no/not listed)",
+  "type": "choices",
+  "domain": "binary01",
+  "calculation": "Coded manually (PI review) from the free-text medication list in the online/phone pre-screening survey; missing = 0",
+  "forms": [
+    "medication_review"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

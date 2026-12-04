@@ -1,0 +1,13 @@
+{
+  "id": "sgc_cva",
+  "display_name": "History of stroke",
+  "description": "Self-reported physician diagnosis of stroke (SAGIC phenotype questionnaire, screening visit / Day 1)",
+  "type": "choices",
+  "domain": "yesno",
+  "forms": [
+    "sagic_pheno"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

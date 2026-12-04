@@ -1,0 +1,13 @@
+{
+  "id": "bp_med_new_n1",
+  "display_name": "New BP medication",
+  "description": "New antihypertensive medication during this period (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "type": "choices",
+  "domain": "yesno",
+  "forms": [
+    "night_visit_1"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

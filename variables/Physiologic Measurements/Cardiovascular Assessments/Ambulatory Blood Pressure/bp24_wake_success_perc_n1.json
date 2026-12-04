@@ -1,0 +1,13 @@
+{
+  "id": "bp24_wake_success_perc_n1",
+  "display_name": "ABPM wake-period success rate",
+  "description": "Percentage of successful readings during the wake period (06:00-22:00; q20 min) (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "type": "numeric",
+  "units": "percent (%)",
+  "forms": [
+    "abpm"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

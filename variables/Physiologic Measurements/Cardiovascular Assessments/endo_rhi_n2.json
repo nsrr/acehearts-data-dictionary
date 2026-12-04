@@ -1,0 +1,12 @@
+{
+  "id": "endo_rhi_n2",
+  "display_name": "Reactive hyperemia index",
+  "description": "EndoPAT 2000 reactive hyperemia index (peripheral endothelial function; higher = better) (assessed the morning after the PSG; End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))",
+  "type": "numeric",
+  "forms": [
+    "endopat"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "avg_dbp_pm_n1",
+  "display_name": "Evening office diastolic BP",
+  "description": "Mean office diastolic BP, evening of the overnight visit (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "type": "numeric",
+  "units": "millimeters of mercury (mmHg)",
+  "calculation": "REDCap calc: mean of dbp_pm_1, dbp_pm_2",
+  "forms": [
+    "night_visit_1"
+  ],
+  "other": {
+    "labels_edited": "bp_diastolic"
+  }
+}

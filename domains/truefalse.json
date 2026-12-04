@@ -1,0 +1,12 @@
+[
+  {
+    "value": "TRUE",
+    "display_name": "Yes",
+    "description": ""
+  },
+  {
+    "value": "FALSE",
+    "display_name": "No",
+    "description": ""
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "id": "sgc_chf",
+  "display_name": "History of heart failure",
+  "description": "Self-reported physician diagnosis of heart failure (SAGIC phenotype questionnaire, screening visit / Day 1)",
+  "type": "choices",
+  "domain": "yesno",
+  "forms": [
+    "sagic_pheno"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "vpassivet_n2",
+  "display_name": "Vpassive (transformed)",
+  "description": "Normality-transformed Vpassive: 100-100*sqrt(1-Vpassive/100) (PUPbeta estimate from the NREM portion of the PSG; End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))",
+  "type": "numeric",
+  "units": "percent of eupneic ventilation (%Veupnea)",
+  "calculation": "Estimated by PUPbeta (frozen version 2025-06-27) from the NREM portion of the manually scored (Noxturnal) PSG; not a REDCap field",
+  "forms": [
+    "psg_endotype_file"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

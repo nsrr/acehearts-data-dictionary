@@ -1,0 +1,14 @@
+{
+  "id": "nsrr_bp_systolic",
+  "display_name": "Systolic blood pressure",
+  "description": "Average resting systolic blood pressure of the office measurements taken the evening before and the morning after each of the two in-laboratory polysomnography nights (up to four session averages). Missing values were discarded from the average. <br><br>Harmonized by the NSRR team to align with <a href=\"https://github.com/UW-GAC/topmed-dcc-harmonized-phenotypes\" target=\"_blank\">TOPMed</a> and <a href=\"https://github.com/uc-cdis/gtex-dictionary/tree/master/gdcdictionary/schemas/\" target=\"_blank\">BioDataCatalyst standards</a>. Source: :avg_sbp_pm_n1:, :avg_sbp_am_n1:, :avg_sbp_pm_n2:, :avg_sbp_am_n2:",
+  "type": "numeric",
+  "units": "millimeters of mercury (mmHg)",
+  "labels": [
+    "bp_systolic"
+  ],
+  "commonly_used": true,
+  "other": {
+    "labels_edited": null
+  }
+}

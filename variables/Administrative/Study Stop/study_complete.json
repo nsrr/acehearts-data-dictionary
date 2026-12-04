@@ -1,0 +1,13 @@
+{
+  "id": "study_complete",
+  "display_name": "Study completed",
+  "description": "Participant completed the study",
+  "type": "choices",
+  "domain": "yesno",
+  "forms": [
+    "study_completion"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

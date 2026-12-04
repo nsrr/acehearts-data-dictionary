@@ -1,0 +1,13 @@
+{
+  "id": "lgn_n2",
+  "display_name": "Loop gain (LGn)",
+  "description": "Loop gain at the natural cycle period (LGn) (PUPbeta estimate from the NREM portion of the PSG; End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))",
+  "type": "numeric",
+  "calculation": "Estimated by PUPbeta (frozen version 2025-06-27) from the NREM portion of the manually scored (Noxturnal) PSG; not a REDCap field",
+  "forms": [
+    "psg_endotype_file"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

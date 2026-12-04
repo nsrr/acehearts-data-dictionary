@@ -1,0 +1,13 @@
+{
+  "id": "hst_o2_nadir_d1",
+  "display_name": "Screening HSAT SpO2 nadir",
+  "description": "Minimum oxygen saturation during the screening home sleep apnea test (Screening visit (Day 1; reference date for all day-offsets))",
+  "type": "numeric",
+  "units": "percent (%)",
+  "forms": [
+    "hst_results"
+  ],
+  "other": {
+    "labels_edited": "minlvlsa"
+  }
+}

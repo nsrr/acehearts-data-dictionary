@@ -1,0 +1,14 @@
+{
+  "id": "bmi_slfrpt",
+  "display_name": "BMI (self-reported)",
+  "description": "Body mass index calculated in REDCap from self-reported height and weight at online/phone pre-screening",
+  "type": "numeric",
+  "units": "kilograms per meter squared (kg/m2)",
+  "calculation": "REDCap calc from self-reported height and weight in the online/phone pre-screening survey",
+  "forms": [
+    "eligibility_demographics"
+  ],
+  "other": {
+    "labels_edited": "bmi"
+  }
+}

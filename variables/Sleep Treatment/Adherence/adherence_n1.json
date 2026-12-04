@@ -1,0 +1,14 @@
+{
+  "id": "adherence_n1",
+  "display_name": "Pill-count adherence",
+  "description": "Study-drug adherence by pill count, % of scheduled doses taken (capped at 100); PI-recalculated value used where available (End of treatment period 1)",
+  "type": "numeric",
+  "units": "percent (%)",
+  "calculation": "(capsules dispensed [34; 36 before 2023-02-24] - capsules left) / (days on drug x 2) x 100, capped at 100; replaced by PI-recalculated value when present",
+  "forms": [
+    "night_visit_1"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

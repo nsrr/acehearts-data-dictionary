@@ -1,0 +1,13 @@
+{
+  "id": "colorimeter_ita_d2",
+  "display_name": "Skin individual typology angle",
+  "description": "Individual typology angle (ITA) measured by skin colorimeter (higher = lighter skin); collected for a subset (Set-up visit (Day 2; after randomization: actigraphy/ABPM set-up, skin colorimetry))",
+  "type": "numeric",
+  "units": "degrees",
+  "forms": [
+    "day_visit_2"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

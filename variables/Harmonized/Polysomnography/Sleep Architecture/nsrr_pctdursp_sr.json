@@ -1,0 +1,14 @@
+{
+  "id": "nsrr_pctdursp_sr",
+  "display_name": "Percentage of total sleep duration (i.e., total sleep time, TST) in REM from polysomnography",
+  "description": "Harmonized by the NSRR team. <br><br>Source values are proportions (0-1) and were multiplied by 100. <br><br>Mean of the two in-laboratory polysomnography nights. Missing values were discarded from the average. Source: :frem_n1:, :frem_n2:",
+  "type": "numeric",
+  "units": "percent (%)",
+  "labels": [
+    "pctdursp_sr_f1t1"
+  ],
+  "commonly_used": true,
+  "other": {
+    "labels_edited": null
+  }
+}

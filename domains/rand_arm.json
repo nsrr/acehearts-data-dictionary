@@ -1,0 +1,12 @@
+[
+  {
+    "value": "AZM-PLA",
+    "display_name": "Acetazolamide then placebo",
+    "description": ""
+  },
+  {
+    "value": "PLA-AZM",
+    "display_name": "Placebo then acetazolamide",
+    "description": ""
+  }
+]

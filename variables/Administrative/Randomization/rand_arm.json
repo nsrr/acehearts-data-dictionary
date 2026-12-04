@@ -1,0 +1,14 @@
+{
+  "id": "rand_arm",
+  "display_name": "Randomized treatment sequence",
+  "description": "Randomized crossover sequence: AZM-PLA = acetazolamide in period 1, placebo in period 2; PLA-AZM = placebo in period 1, acetazolamide in period 2.",
+  "type": "choices",
+  "domain": "rand_arm",
+  "commonly_used": true,
+  "forms": [
+    "randomization"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

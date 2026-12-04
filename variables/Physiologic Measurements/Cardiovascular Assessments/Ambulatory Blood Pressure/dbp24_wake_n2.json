@@ -1,0 +1,13 @@
+{
+  "id": "dbp24_wake_n2",
+  "display_name": "Wake-period diastolic BP",
+  "description": "Mean diastolic BP during the wake period (End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))",
+  "type": "numeric",
+  "units": "millimeters of mercury (mmHg)",
+  "forms": [
+    "abpm"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

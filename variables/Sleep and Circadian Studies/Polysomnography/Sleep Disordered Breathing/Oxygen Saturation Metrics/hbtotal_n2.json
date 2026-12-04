@@ -1,0 +1,14 @@
+{
+  "id": "hbtotal_n2",
+  "display_name": "Hypoxic burden",
+  "description": "Hypoxic burden (Azarbarzin et al.): total area under the event-related desaturation curve per hour of sleep; computed by PUPbeta from the manually scored PSG (End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))",
+  "type": "numeric",
+  "units": "percentage-minutes per hour (%min/h)",
+  "calculation": "Computed by PUPbeta (frozen version 2025-06-27) from the manually scored (Noxturnal) PSG; not a REDCap field",
+  "forms": [
+    "psg_endotype_file"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "date_d1",
+  "display_name": "Screening visit date",
+  "description": "Date of the screening visit (reference date; always 0). Expressed as days since the screening visit (date_d1 = 0); calendar dates removed for de-identification.",
+  "type": "integer",
+  "units": "days from index date",
+  "calculation": "Converted to days since this visit (=0); time of day removed",
+  "forms": [
+    "day_visit_1"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

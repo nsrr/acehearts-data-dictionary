@@ -1,0 +1,13 @@
+{
+  "id": "dvpa1_n1",
+  "display_name": "SD-VPA list 1 overnight memory change",
+  "description": "SD-VPA list 1: morning minus evening percent correct (overnight memory improvement) (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "type": "numeric",
+  "calculation": "vpa1_am_correctp minus vpa1_pm_correctp",
+  "forms": [
+    "vpa_list_1"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

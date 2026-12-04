@@ -1,0 +1,13 @@
+{
+  "id": "sgc_htn",
+  "display_name": "History of high blood pressure",
+  "description": "Self-reported physician diagnosis of high blood pressure (SAGIC phenotype questionnaire, screening visit / Day 1)",
+  "type": "choices",
+  "domain": "yesno",
+  "forms": [
+    "sagic_pheno"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

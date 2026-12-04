@@ -1,0 +1,14 @@
+{
+  "id": "avg_pulse_d1",
+  "display_name": "Resting heart rate",
+  "description": "Mean of seated resting heart rate measurements (Screening visit (Day 1; reference date for all day-offsets))",
+  "type": "numeric",
+  "units": "beats per minute (bpm)",
+  "calculation": "Mean of the two readings",
+  "forms": [
+    "day_visit_1"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "dbp24_all_n2",
+  "display_name": "24-h diastolic BP",
+  "description": "24-hour mean diastolic blood pressure (End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))",
+  "type": "numeric",
+  "units": "millimeters of mercury (mmHg)",
+  "forms": [
+    "abpm"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

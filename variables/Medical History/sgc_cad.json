@@ -1,0 +1,13 @@
+{
+  "id": "sgc_cad",
+  "display_name": "History of coronary artery disease",
+  "description": "Self-reported physician diagnosis of coronary artery disease (SAGIC phenotype questionnaire, screening visit / Day 1)",
+  "type": "choices",
+  "domain": "yesno",
+  "forms": [
+    "sagic_pheno"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

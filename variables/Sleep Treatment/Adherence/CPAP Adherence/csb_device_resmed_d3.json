@@ -1,0 +1,13 @@
+{
+  "id": "csb_device_resmed_d3",
+  "display_name": "Device Cheyne-Stokes respiration",
+  "description": "Device-reported Cheyne-Stokes respiration, minutes per night (End of optional open-label CPAP phase)",
+  "type": "numeric",
+  "units": "minutes per night",
+  "forms": [
+    "cpap_device"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "avg_sbp_am_n1",
+  "display_name": "Morning office systolic BP",
+  "description": "Mean office systolic BP, morning after the overnight visit (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "type": "numeric",
+  "units": "millimeters of mercury (mmHg)",
+  "calculation": "REDCap calc: mean of sbp_am_1, sbp_am_2",
+  "forms": [
+    "night_visit_1"
+  ],
+  "other": {
+    "labels_edited": "bp_systolic"
+  }
+}

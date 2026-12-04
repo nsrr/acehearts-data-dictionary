@@ -1,0 +1,14 @@
+{
+  "id": "avg_pulse_am_n1",
+  "display_name": "Morning resting heart rate",
+  "description": "Mean resting heart rate, morning after the overnight visit (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "type": "numeric",
+  "units": "beats per minute (bpm)",
+  "calculation": "Mean of the two readings",
+  "forms": [
+    "night_visit_1"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

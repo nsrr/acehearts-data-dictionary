@@ -1,0 +1,14 @@
+{
+  "id": "race",
+  "display_name": "Race",
+  "description": "Self-reported race (online/phone pre-screening survey)",
+  "type": "choices",
+  "domain": "race",
+  "commonly_used": true,
+  "forms": [
+    "eligibility_demographics"
+  ],
+  "other": {
+    "labels_edited": "race"
+  }
+}

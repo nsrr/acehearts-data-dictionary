@@ -1,0 +1,13 @@
+{
+  "id": "percent_days_4h_d3",
+  "display_name": "Percent days CPAP use >=4 h",
+  "description": "Percentage of CPAP-phase days with device use >=4 hours (End of optional open-label CPAP phase (daytime visit; nonrandomized, always last))",
+  "type": "numeric",
+  "units": "percent (%)",
+  "forms": [
+    "cpap_device"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

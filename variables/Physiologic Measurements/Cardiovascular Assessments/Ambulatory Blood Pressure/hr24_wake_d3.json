@@ -1,0 +1,13 @@
+{
+  "id": "hr24_wake_d3",
+  "display_name": "Wake-period heart rate",
+  "description": "Mean heart rate during the wake period (End of optional open-label CPAP phase (daytime visit; nonrandomized, always last))",
+  "type": "numeric",
+  "units": "beats per minute (bpm)",
+  "forms": [
+    "abpm"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

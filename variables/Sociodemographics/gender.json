@@ -1,0 +1,13 @@
+{
+  "id": "gender",
+  "display_name": "Gender",
+  "description": "Self-reported gender identity (online/phone pre-screening survey)",
+  "type": "choices",
+  "domain": "gender",
+  "forms": [
+    "eligibility_demographics"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

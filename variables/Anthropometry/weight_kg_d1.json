@@ -1,0 +1,13 @@
+{
+  "id": "weight_kg_d1",
+  "display_name": "Weight",
+  "description": "Body weight measured at visit (Screening visit (Day 1; reference date for all day-offsets))",
+  "type": "numeric",
+  "units": "kilograms (kg)",
+  "forms": [
+    "day_visit_1"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

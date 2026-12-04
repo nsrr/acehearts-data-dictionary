@@ -1,0 +1,17 @@
+{
+  "id": "sss_score_n2",
+  "display_name": "Stanford Sleepiness Scale Score (end of treatment period 2)",
+  "description": "Score from Stanford Sleepiness Scale (SSS). A subjective measure of sleepiness from 1-7, where higher scores indicate more sleepiness (Hoddes, E., & Dement, W. Z. V (1972). The development and use of the Stanford Sleepiness Scale (SSS). Psychophysiology, 9, 150.) <br><br>External semantic reference: [CDE](https://cde.nlm.nih.gov/deView?tinyId=XkNnAyb6d5E)<br><br>Assessed the morning after the PSG. End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm).<br><br>[Search for all Stanford Sleepiness Scale variables within this dataset](https://sleepdata.org/datasets/acehearts/variables?search=sss)",
+  "type": "choices",
+  "domain": "sss",
+  "labels": [
+    "sss_total",
+    "XkNnAyb6d5E"
+  ],
+  "forms": [
+    "rcsq_sss"
+  ],
+  "other": {
+    "labels_edited": "sss_total;subjective_sleepiness"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "bp24_wake_success_perc_d3",
+  "display_name": "ABPM wake-period success rate",
+  "description": "Percentage of successful readings during the wake period (06:00-22:00; q20 min) (End of optional open-label CPAP phase (daytime visit; nonrandomized, always last))",
+  "type": "numeric",
+  "units": "percent (%)",
+  "forms": [
+    "abpm"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "early_dc_reason",
+  "display_name": "Early discontinuation reason",
+  "description": "Reason for early discontinuation",
+  "type": "choices",
+  "domain": "early_dc_reason",
+  "forms": [
+    "study_completion"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "value": "Very light",
+    "display_name": "Very light",
+    "description": ""
+  },
+  {
+    "value": "Light",
+    "display_name": "Light",
+    "description": ""
+  },
+  {
+    "value": "Intermediate",
+    "display_name": "Intermediate",
+    "description": ""
+  },
+  {
+    "value": "Tan",
+    "display_name": "Tan",
+    "description": ""
+  },
+  {
+    "value": "Brown",
+    "display_name": "Brown",
+    "description": ""
+  },
+  {
+    "value": "Dark",
+    "display_name": "Dark",
+    "description": ""
+  }
+]

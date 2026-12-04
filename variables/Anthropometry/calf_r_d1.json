@@ -1,0 +1,14 @@
+{
+  "id": "calf_r_d1",
+  "display_name": "Right calf circumference",
+  "description": "Right calf circumference (Screening visit (Day 1; reference date for all day-offsets))",
+  "type": "numeric",
+  "units": "centimeters (cm)",
+  "calculation": "Renamed (REDCap field mislabeled _n3)",
+  "forms": [
+    "day_visit_1"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

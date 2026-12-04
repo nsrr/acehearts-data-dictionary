@@ -1,0 +1,16 @@
+{
+  "id": "rcsq_q2_sleep_latency_d3",
+  "display_name": "Richards-Campbell Sleep Questionnaire (RCSQ): Sleep latency (end of CPAP phase)",
+  "description": "Item from the Richards-Campbell Sleep Questionnaire (RCSQ). Perceived time to fall asleep, rated from fell asleep almost immediately (100) to never could fall asleep (0), on a 0-100 visual analog scale; higher = better perceived sleep. [Richards, K. C., O'Sullivan, P. S., & Phillips, R. L. 2000](https://doi.org/10.1037/t66848-000)<br><br>End of optional open-label CPAP phase (daytime visit; nonrandomized, always last).<br><br>[Search for all RCSQ variables within this dataset](https://sleepdata.org/datasets/acehearts/variables?search=rcsq)",
+  "type": "numeric",
+  "labels": [
+    "rcsq_02sleeplatency",
+    "rcsq"
+  ],
+  "forms": [
+    "rcsq_sss"
+  ],
+  "other": {
+    "labels_edited": "rcsq_02sleeplatency;rcsq"
+  }
+}

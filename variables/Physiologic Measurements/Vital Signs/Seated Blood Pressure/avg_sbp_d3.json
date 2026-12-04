@@ -1,0 +1,14 @@
+{
+  "id": "avg_sbp_d3",
+  "display_name": "Office systolic BP",
+  "description": "Mean of seated office systolic blood pressure measurements (after 3-5 min rest; 2+ readings 1-2 min apart) (End of optional open-label CPAP phase (daytime visit; nonrandomized, always last))",
+  "type": "numeric",
+  "units": "millimeters of mercury (mmHg)",
+  "calculation": "REDCap calc: mean of sbp_am_1_d3, sbp_am_2_d3",
+  "forms": [
+    "day_visit_3"
+  ],
+  "other": {
+    "labels_edited": "bp_systolic"
+  }
+}

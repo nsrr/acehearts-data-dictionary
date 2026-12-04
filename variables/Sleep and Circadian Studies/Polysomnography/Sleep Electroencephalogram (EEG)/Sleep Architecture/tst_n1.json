@@ -1,0 +1,14 @@
+{
+  "id": "tst_n1",
+  "display_name": "Total sleep time",
+  "description": "Polysomnographic total sleep time; computed by PUPbeta from the manually scored PSG (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "type": "numeric",
+  "units": "minutes (min)",
+  "calculation": "Computed by PUPbeta (frozen version 2025-06-27) from the manually scored (Noxturnal) PSG; not a REDCap field",
+  "forms": [
+    "psg_endotype_file"
+  ],
+  "other": {
+    "labels_edited": "ttldursp_f1t1;tst"
+  }
+}

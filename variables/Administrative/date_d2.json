@@ -1,0 +1,14 @@
+{
+  "id": "date_d2",
+  "display_name": "Baseline visit date",
+  "description": "Date of the set-up visit (Day 2). Expressed as days since the screening visit (date_d1 = 0); calendar dates removed for de-identification.",
+  "type": "integer",
+  "units": "days from index date",
+  "calculation": "Converted to days since date_d1",
+  "forms": [
+    "day_visit_2"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

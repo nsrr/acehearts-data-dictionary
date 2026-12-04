@@ -1,0 +1,37 @@
+[
+  {
+    "value": "Asleep",
+    "display_name": "Asleep",
+    "description": ""
+  },
+  {
+    "value": "Awake, but relaxed; responsive but not fully alert",
+    "display_name": "Awake, but relaxed; responsive but not fully alert",
+    "description": ""
+  },
+  {
+    "value": "Feeling active, vital, alert, or wide awake",
+    "display_name": "Feeling active, vital, alert, or wide awake",
+    "description": ""
+  },
+  {
+    "value": "Foggy; losing interest in remaining awake; slowed down",
+    "display_name": "Foggy; losing interest in remaining awake; slowed down",
+    "description": ""
+  },
+  {
+    "value": "Functioning at high levels, but not fully alert",
+    "display_name": "Functioning at high levels, but not fully alert",
+    "description": ""
+  },
+  {
+    "value": "Sleepy, woozy, fighting sleep; prefer to lie down",
+    "display_name": "Sleepy, woozy, fighting sleep; prefer to lie down",
+    "description": ""
+  },
+  {
+    "value": "Somewhat foggy, let down",
+    "display_name": "Somewhat foggy, let down",
+    "description": ""
+  }
+]

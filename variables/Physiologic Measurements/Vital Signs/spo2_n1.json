@@ -1,0 +1,13 @@
+{
+  "id": "spo2_n1",
+  "display_name": "Resting SpO2",
+  "description": "Resting awake pulse oximetry oxygen saturation, evening before the PSG (vs. the _am variable measured the morning after) (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "type": "numeric",
+  "units": "percent (%)",
+  "forms": [
+    "night_visit_1"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

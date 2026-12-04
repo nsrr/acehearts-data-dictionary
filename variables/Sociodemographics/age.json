@@ -1,0 +1,14 @@
+{
+  "id": "age",
+  "display_name": "Age",
+  "description": "Age at online/phone pre-screening (self-reported)",
+  "type": "integer",
+  "units": "years",
+  "commonly_used": true,
+  "forms": [
+    "eligibility_demographics"
+  ],
+  "other": {
+    "labels_edited": "age"
+  }
+}

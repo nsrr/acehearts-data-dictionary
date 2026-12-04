@@ -1,0 +1,14 @@
+{
+  "id": "system_n1",
+  "display_name": "PSG acquisition system",
+  "description": "Polysomnography acquisition system (Nox A1, or Nihon Kohden recording imported and scored in Noxturnal) (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "type": "choices",
+  "domain": "psg_system",
+  "calculation": "PSG acquisition system from the PSG/endotype export (Nox vs Nihon Kohden re-scored in Noxturnal)",
+  "forms": [
+    "psg_endotype_file"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

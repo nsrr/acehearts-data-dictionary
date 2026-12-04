@@ -1,0 +1,13 @@
+{
+  "id": "spo2_d1",
+  "display_name": "Resting SpO2",
+  "description": "Resting awake pulse oximetry oxygen saturation (Screening visit (Day 1; reference date for all day-offsets))",
+  "type": "numeric",
+  "units": "percent (%)",
+  "forms": [
+    "day_visit_1"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

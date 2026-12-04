@@ -1,0 +1,15 @@
+{
+  "id": "hispanic",
+  "display_name": "Hispanic or Latino ethnicity",
+  "description": "Self-reported Hispanic or Latino ethnicity (online/phone pre-screening survey)",
+  "type": "choices",
+  "domain": "yesno",
+  "calculation": "Recoded: 'Hispanic or Latino' -> Yes; 'NOT Hispanic or Latino' -> No",
+  "commonly_used": true,
+  "forms": [
+    "eligibility_demographics"
+  ],
+  "other": {
+    "labels_edited": "ethnicity"
+  }
+}

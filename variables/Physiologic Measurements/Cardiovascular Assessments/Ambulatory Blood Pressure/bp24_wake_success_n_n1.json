@@ -1,0 +1,13 @@
+{
+  "id": "bp24_wake_success_n_n1",
+  "display_name": "ABPM wake-period successful readings",
+  "description": "Number of successful readings during the wake period (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "type": "numeric",
+  "units": "counts",
+  "forms": [
+    "abpm"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

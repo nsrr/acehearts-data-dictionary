@@ -1,0 +1,13 @@
+{
+  "id": "paptotal_calc_d3",
+  "display_name": "Mean nightly CPAP use (all days)",
+  "description": "Mean nightly CPAP use averaged over all days of the phase (End of optional open-label CPAP phase (daytime visit; nonrandomized, always last))",
+  "type": "numeric",
+  "units": "minutes per night",
+  "forms": [
+    "cpap_device"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

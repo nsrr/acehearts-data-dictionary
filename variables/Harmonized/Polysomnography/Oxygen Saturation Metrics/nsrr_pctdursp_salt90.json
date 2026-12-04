@@ -1,0 +1,15 @@
+{
+  "id": "nsrr_pctdursp_salt90",
+  "display_name": "Percentage of total sleep duration (i.e., total sleep time, TST) with oxygen saturation below 90% from polysomnography",
+  "description": "Harmonized by the NSRR team. <br><br>Mean of the two in-laboratory polysomnography nights. Missing values were discarded from the average. Source: :t90_n1:, :t90_n2:",
+  "type": "numeric",
+  "units": "percent (%)",
+  "labels": [
+    "pctlt90",
+    "pctdursp_salt90_f1t1"
+  ],
+  "commonly_used": true,
+  "other": {
+    "labels_edited": null
+  }
+}

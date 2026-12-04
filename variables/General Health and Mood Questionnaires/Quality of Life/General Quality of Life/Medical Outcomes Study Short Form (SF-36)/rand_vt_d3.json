@@ -1,0 +1,17 @@
+{
+  "id": "rand_vt_d3",
+  "display_name": "Medical Outcomes Study SF-36: Vitality subscale score (end of CPAP phase)",
+  "description": "The subscale score is based on 4 items from the Medical Outcomes Study Short Form 36 (SF-36). A high score suggests the participant \"feels full of pep and energy all of the time in the past 4 week \". [Ware JE and Sherbourne CD, 1992 (PubMed ID: 1593914)](https://www.ncbi.nlm.nih.gov/pubmed/1593914/)<br><br>Scored per RAND 36-Item Health Survey 1.0 scoring (Hays 1993): items rescaled 0-100 and the subscale score is the mean of answered items (range 0-100; higher = better health). End of optional open-label CPAP phase (daytime visit; nonrandomized, always last).<br><br>[Search for all SF-36 variables within this dataset](https://sleepdata.org/datasets/acehearts/variables?search=rand)",
+  "type": "numeric",
+  "calculation": "Scored per RAND 36-Item Health Survey 1.0 (Hays 1993): items rescaled 0-100, domain = mean of answered items (score_rand36.R)",
+  "labels": [
+    "mossf36_vtscore",
+    "mossf36"
+  ],
+  "forms": [
+    "rand36"
+  ],
+  "other": {
+    "labels_edited": "mossf36_vtscore;mossf36"
+  }
+}

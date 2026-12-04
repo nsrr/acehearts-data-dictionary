@@ -1,0 +1,14 @@
+{
+  "id": "map24_all_n2",
+  "display_name": "24-h mean BP",
+  "description": "24-hour mean blood pressure from device oscillometric output (co-primary outcome, MBP24) (End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))",
+  "type": "numeric",
+  "units": "millimeters of mercury (mmHg)",
+  "commonly_used": true,
+  "forms": [
+    "abpm"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

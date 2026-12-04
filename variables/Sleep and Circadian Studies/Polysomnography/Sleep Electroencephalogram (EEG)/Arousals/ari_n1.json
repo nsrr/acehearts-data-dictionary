@@ -1,0 +1,14 @@
+{
+  "id": "ari_n1",
+  "display_name": "Arousal index",
+  "description": "Cortical arousals per hour of total sleep time; computed by PUPbeta from the manually scored PSG (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "type": "numeric",
+  "units": "number of events per hour",
+  "calculation": "Computed by PUPbeta (frozen version 2025-06-27) from the manually scored (Noxturnal) PSG; not a REDCap field",
+  "forms": [
+    "psg_endotype_file"
+  ],
+  "other": {
+    "labels_edited": "phrnumar_f1t1"
+  }
+}

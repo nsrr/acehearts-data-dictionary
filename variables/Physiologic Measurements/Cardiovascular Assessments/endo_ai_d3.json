@@ -1,0 +1,13 @@
+{
+  "id": "endo_ai_d3",
+  "display_name": "Augmentation index",
+  "description": "EndoPAT-derived augmentation index (arterial wave reflection/stiffness) (End of optional open-label CPAP phase (daytime visit; nonrandomized, always last))",
+  "type": "numeric",
+  "units": "percent (%)",
+  "forms": [
+    "endopat"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

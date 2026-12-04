@@ -1,0 +1,13 @@
+{
+  "id": "fcentralahi_n1",
+  "display_name": "Fraction of central events",
+  "description": "Proportion of apneas/hypopneas scored as central (0-1); computed by PUPbeta from the manually scored PSG (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "type": "numeric",
+  "calculation": "Computed by PUPbeta (frozen version 2025-06-27) from the manually scored (Noxturnal) PSG; not a REDCap field",
+  "forms": [
+    "psg_endotype_file"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

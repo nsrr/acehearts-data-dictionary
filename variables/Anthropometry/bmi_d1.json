@@ -1,0 +1,14 @@
+{
+  "id": "bmi_d1",
+  "display_name": "Bmi",
+  "description": "Body mass index from measured height and weight (Screening visit (Day 1; reference date for all day-offsets))",
+  "type": "numeric",
+  "units": "kilograms per meter squared (kg/m2)",
+  "commonly_used": true,
+  "forms": [
+    "day_visit_1"
+  ],
+  "other": {
+    "labels_edited": "bmi"
+  }
+}

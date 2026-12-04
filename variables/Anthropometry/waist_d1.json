@@ -1,0 +1,13 @@
+{
+  "id": "waist_d1",
+  "display_name": "Waist circumference",
+  "description": "Waist circumference (Screening visit (Day 1; reference date for all day-offsets))",
+  "type": "numeric",
+  "units": "centimeters (cm)",
+  "forms": [
+    "day_visit_1"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

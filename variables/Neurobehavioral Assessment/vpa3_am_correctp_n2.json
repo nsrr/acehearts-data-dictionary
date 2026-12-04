@@ -1,0 +1,13 @@
+{
+  "id": "vpa3_am_correctp_n2",
+  "display_name": "SD-VPA list 3 morning recall",
+  "description": "SD-VPA list 3: percent word pairs correct at morning recall (End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))",
+  "type": "numeric",
+  "units": "percent (%)",
+  "forms": [
+    "vpa_list_3"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

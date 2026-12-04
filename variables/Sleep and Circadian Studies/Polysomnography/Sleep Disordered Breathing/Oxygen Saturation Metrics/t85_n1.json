@@ -1,0 +1,14 @@
+{
+  "id": "t85_n1",
+  "display_name": "Time SpO2<85%",
+  "description": "Percentage of total sleep time with SpO2 <85%; computed by PUPbeta from the manually scored PSG (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "type": "numeric",
+  "units": "percent (%)",
+  "calculation": "Computed by PUPbeta (frozen version 2025-06-27) from the manually scored (Noxturnal) PSG; not a REDCap field",
+  "forms": [
+    "psg_endotype_file"
+  ],
+  "other": {
+    "labels_edited": "pctlt85;pctdursp_salt85_f1t1"
+  }
+}

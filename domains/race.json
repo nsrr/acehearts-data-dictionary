@@ -1,0 +1,27 @@
+[
+  {
+    "value": "Asian",
+    "display_name": "Asian",
+    "description": ""
+  },
+  {
+    "value": "Black or African American",
+    "display_name": "Black or African American",
+    "description": ""
+  },
+  {
+    "value": "More Than One Race",
+    "display_name": "More Than One Race",
+    "description": ""
+  },
+  {
+    "value": "Unknown / Not Reported",
+    "display_name": "Unknown / Not Reported",
+    "description": ""
+  },
+  {
+    "value": "White",
+    "display_name": "White",
+    "description": ""
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "id": "epr_d3",
+  "display_name": "Expiratory pressure relief setting",
+  "description": "Expiratory pressure relief (EPR) level setting; 0 = off (End of optional open-label CPAP phase)",
+  "type": "numeric",
+  "forms": [
+    "cpap_device"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

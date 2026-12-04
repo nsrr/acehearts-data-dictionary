@@ -1,0 +1,13 @@
+{
+  "id": "map24_all_d3",
+  "display_name": "24-h mean BP",
+  "description": "24-hour mean blood pressure from device oscillometric output (co-primary outcome, MBP24) (End of optional open-label CPAP phase (daytime visit; nonrandomized, always last))",
+  "type": "numeric",
+  "units": "millimeters of mercury (mmHg)",
+  "forms": [
+    "abpm"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

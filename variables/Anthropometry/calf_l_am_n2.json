@@ -1,0 +1,14 @@
+{
+  "id": "calf_l_am_n2",
+  "display_name": "Morning left calf circumference",
+  "description": "Left calf circumference, morning after the overnight visit (End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))",
+  "type": "numeric",
+  "units": "centimeters (cm)",
+  "calculation": "Renamed",
+  "forms": [
+    "night_visit_2"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

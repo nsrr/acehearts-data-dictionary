@@ -1,0 +1,12 @@
+{
+  "id": "endo_rhi_d3",
+  "display_name": "Reactive hyperemia index",
+  "description": "EndoPAT 2000 reactive hyperemia index (peripheral endothelial function; higher = better) (End of optional open-label CPAP phase (daytime visit; nonrandomized, always last))",
+  "type": "numeric",
+  "forms": [
+    "endopat"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

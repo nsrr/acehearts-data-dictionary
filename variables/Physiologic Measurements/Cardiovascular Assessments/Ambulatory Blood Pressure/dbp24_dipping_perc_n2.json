@@ -1,0 +1,13 @@
+{
+  "id": "dbp24_dipping_perc_n2",
+  "display_name": "Diastolic nocturnal dipping",
+  "description": "Percentage decline in diastolic BP from wake to sleep period (End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))",
+  "type": "numeric",
+  "units": "percent (%)",
+  "forms": [
+    "abpm"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

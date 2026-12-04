@@ -1,0 +1,13 @@
+{
+  "id": "bp_med_new_d3",
+  "display_name": "New BP medication",
+  "description": "New antihypertensive medication during this period (End of optional open-label CPAP phase (daytime visit; nonrandomized, always last))",
+  "type": "choices",
+  "domain": "yesno",
+  "forms": [
+    "day_visit_3"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

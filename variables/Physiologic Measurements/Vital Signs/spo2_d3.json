@@ -1,0 +1,13 @@
+{
+  "id": "spo2_d3",
+  "display_name": "Resting SpO2",
+  "description": "Resting awake pulse oximetry oxygen saturation (End of optional open-label CPAP phase (daytime visit; nonrandomized, always last))",
+  "type": "numeric",
+  "units": "percent (%)",
+  "forms": [
+    "day_visit_3"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

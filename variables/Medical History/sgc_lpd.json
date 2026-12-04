@@ -1,0 +1,14 @@
+{
+  "id": "sgc_lpd",
+  "display_name": "History of high cholesterol and/or triglycerides",
+  "description": "Self-reported physician diagnosis of high cholesterol and/or triglycerides (SAGIC phenotype questionnaire, screening visit / Day 1)",
+  "type": "choices",
+  "domain": "yesno",
+  "calculation": "Renamed",
+  "forms": [
+    "sagic_pheno"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

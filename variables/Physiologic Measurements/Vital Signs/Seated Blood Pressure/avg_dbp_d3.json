@@ -1,0 +1,14 @@
+{
+  "id": "avg_dbp_d3",
+  "display_name": "Office diastolic BP",
+  "description": "Mean of seated office diastolic blood pressure measurements (End of optional open-label CPAP phase (daytime visit; nonrandomized, always last))",
+  "type": "numeric",
+  "units": "millimeters of mercury (mmHg)",
+  "calculation": "REDCap calc: mean of dbp_am_1_d3, dbp_am_2_d3",
+  "forms": [
+    "day_visit_3"
+  ],
+  "other": {
+    "labels_edited": "bp_diastolic"
+  }
+}

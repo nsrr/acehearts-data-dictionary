@@ -1,0 +1,15 @@
+{
+  "id": "nsrr_tst_f1",
+  "display_name": "Total Sleep Duration: the interval between sleep onset and sleep offset while the participant is asleep from polysomnography",
+  "description": "Harmonized by the NSRR team. Conventionally, this would be called total sleep time (TST) (i.e. total time spent in stage 1 or greater). <br><br>Mean of the two in-laboratory polysomnography nights. Missing values were discarded from the average. Source: :tst_n1:, :tst_n2:",
+  "type": "numeric",
+  "units": "minutes (min)",
+  "labels": [
+    "ttldursp_f1t1",
+    "tst"
+  ],
+  "commonly_used": true,
+  "other": {
+    "labels_edited": null
+  }
+}

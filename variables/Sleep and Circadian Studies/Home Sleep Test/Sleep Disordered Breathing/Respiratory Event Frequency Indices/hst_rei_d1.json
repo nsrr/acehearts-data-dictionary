@@ -1,0 +1,13 @@
+{
+  "id": "hst_rei_d1",
+  "display_name": "Screening HSAT respiratory event index",
+  "description": "Respiratory event index (pAHI, 3% criterion) from the screening home sleep apnea test (WatchPAT One; two participants qualified with an alternative recent sleep study) (Screening visit (Day 1; reference date for all day-offsets))",
+  "type": "numeric",
+  "units": "number of events per hour",
+  "forms": [
+    "hst_results"
+  ],
+  "other": {
+    "labels_edited": "ahi3"
+  }
+}

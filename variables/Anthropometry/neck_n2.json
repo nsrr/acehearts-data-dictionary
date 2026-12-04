@@ -1,0 +1,13 @@
+{
+  "id": "neck_n2",
+  "display_name": "Neck circumference",
+  "description": "Neck circumference, evening before the PSG (vs. the _am variable measured the morning after) (End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))",
+  "type": "numeric",
+  "units": "centimeters (cm)",
+  "forms": [
+    "night_visit_2"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

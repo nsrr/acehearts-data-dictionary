@@ -1,0 +1,13 @@
+{
+  "id": "vpa1_pm_correctp_n1",
+  "display_name": "SD-VPA list 1 evening recall",
+  "description": "San Diego Verbal Paired-Associates task, list 1: percent word pairs correct at evening training (final attempt) (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "type": "numeric",
+  "units": "percent (%)",
+  "forms": [
+    "vpa_list_1"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "guess_order_intervention",
+  "display_name": "Participant guess of treatment order",
+  "description": "Participant's guess of their treatment order, asked on the morning after the second overnight study (blinding assessment)",
+  "type": "choices",
+  "domain": "guess_order",
+  "forms": [
+    "study_drug_order"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

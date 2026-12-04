@@ -1,0 +1,13 @@
+{
+  "id": "bp24_msi_n1",
+  "display_name": "Morning surge",
+  "description": "Morning blood pressure surge index from ABPM (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "type": "numeric",
+  "units": "millimeters of mercury (mmHg)",
+  "forms": [
+    "abpm"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

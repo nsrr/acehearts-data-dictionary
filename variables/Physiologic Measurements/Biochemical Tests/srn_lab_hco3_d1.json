@@ -1,0 +1,14 @@
+{
+  "id": "srn_lab_hco3_d1",
+  "display_name": "Screening bicarbonate",
+  "description": "Serum bicarbonate at screening (Screening visit (Day 1; reference date for all day-offsets))",
+  "type": "numeric",
+  "units": "millimoles per liter (mmol/L)",
+  "calculation": "Renamed (total CO2)",
+  "forms": [
+    "day_visit_1"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

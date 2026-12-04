@@ -1,0 +1,13 @@
+{
+  "id": "date_cpap_initiation_d3",
+  "display_name": "CPAP initiation date",
+  "description": "Date CPAP was initiated (device set-up). Expressed as days since the screening visit (date_d1 = 0); calendar dates removed for de-identification.",
+  "type": "integer",
+  "units": "days from index date",
+  "forms": [
+    "cpap_device"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

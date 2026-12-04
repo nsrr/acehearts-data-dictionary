@@ -1,0 +1,14 @@
+{
+  "id": "spo2mean_n1",
+  "display_name": "Mean SpO2",
+  "description": "Mean oxygen saturation during sleep; computed by PUPbeta from the manually scored PSG (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "type": "numeric",
+  "units": "percent (%)",
+  "calculation": "Computed by PUPbeta (frozen version 2025-06-27) from the manually scored (Noxturnal) PSG; not a REDCap field",
+  "forms": [
+    "psg_endotype_file"
+  ],
+  "other": {
+    "labels_edited": "avglvlsa_f1t1"
+  }
+}

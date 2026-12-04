@@ -1,0 +1,13 @@
+{
+  "id": "srn_lab_hgb_d1",
+  "display_name": "Screening hemoglobin",
+  "description": "Hemoglobin at screening (Screening visit (Day 1; reference date for all day-offsets))",
+  "type": "numeric",
+  "units": "grams per deciliter (g/dL)",
+  "forms": [
+    "day_visit_1"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

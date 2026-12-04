@@ -1,0 +1,14 @@
+{
+  "id": "eventdurationmean_n1",
+  "display_name": "Mean respiratory event duration (3%/arousal)",
+  "description": "Mean duration of scored apneas/hypopneas (3% or arousal criterion); computed by PUPbeta from the manually scored PSG (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "type": "numeric",
+  "units": "seconds (s)",
+  "calculation": "Computed by PUPbeta (frozen version 2025-06-27) from the manually scored (Noxturnal) PSG; not a REDCap field",
+  "forms": [
+    "psg_endotype_file"
+  ],
+  "other": {
+    "labels_edited": "avgdurah_ap0uhp3x3r_f1t1"
+  }
+}

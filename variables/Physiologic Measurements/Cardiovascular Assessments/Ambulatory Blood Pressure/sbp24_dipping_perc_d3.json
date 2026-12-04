@@ -1,0 +1,13 @@
+{
+  "id": "sbp24_dipping_perc_d3",
+  "display_name": "Systolic nocturnal dipping",
+  "description": "Percentage decline in systolic BP from wake to sleep period (End of optional open-label CPAP phase (daytime visit; nonrandomized, always last))",
+  "type": "numeric",
+  "units": "percent (%)",
+  "forms": [
+    "abpm"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

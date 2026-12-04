@@ -1,0 +1,11 @@
+{
+  "id": "lowered_azm_n2",
+  "display_name": "Dose reduced",
+  "description": "Study-drug dose reduced to one capsule nightly for adverse effects during this period (PI-approved; assigned from study records)",
+  "type": "choices",
+  "domain": "truefalse",
+  "calculation": "Assigned from study records (participants with PI-approved dose reduction to 1 capsule nightly); not a REDCap field",
+  "other": {
+    "labels_edited": null
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "lg1_n1",
+  "display_name": "Loop gain (LG1)",
+  "description": "Loop gain at 1-minute cycle period, estimated from the NREM portion of the polysomnography with PUPbeta (higher = greater ventilatory instability) (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "type": "numeric",
+  "calculation": "Estimated by PUPbeta (frozen version 2025-06-27) from the NREM portion of the manually scored (Noxturnal) PSG; not a REDCap field",
+  "forms": [
+    "psg_endotype_file"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "value": "Never",
+    "display_name": "Never smoker",
+    "description": ""
+  },
+  {
+    "value": "Former",
+    "display_name": "Former smoker",
+    "description": ""
+  },
+  {
+    "value": "Current",
+    "display_name": "Current smoker",
+    "description": ""
+  }
+]

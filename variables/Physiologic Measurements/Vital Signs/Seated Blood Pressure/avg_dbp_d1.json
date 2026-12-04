@@ -1,0 +1,14 @@
+{
+  "id": "avg_dbp_d1",
+  "display_name": "Office diastolic BP",
+  "description": "Mean of seated office diastolic blood pressure measurements (Screening visit (Day 1; reference date for all day-offsets))",
+  "type": "numeric",
+  "units": "millimeters of mercury (mmHg)",
+  "calculation": "REDCap calc: mean of dbp1_d1, dbp2_d1",
+  "forms": [
+    "day_visit_1"
+  ],
+  "other": {
+    "labels_edited": "bp_diastolic"
+  }
+}

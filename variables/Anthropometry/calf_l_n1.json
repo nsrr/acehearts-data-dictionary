@@ -1,0 +1,13 @@
+{
+  "id": "calf_l_n1",
+  "display_name": "Left calf circumference",
+  "description": "Left calf circumference, evening before the PSG (vs. the _am variable measured the morning after) (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "type": "numeric",
+  "units": "centimeters (cm)",
+  "forms": [
+    "night_visit_1"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

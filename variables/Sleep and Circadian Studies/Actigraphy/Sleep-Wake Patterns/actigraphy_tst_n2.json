@@ -1,0 +1,13 @@
+{
+  "id": "actigraphy_tst_n2",
+  "display_name": "Home sleep duration",
+  "description": "Mean nightly sleep duration at home during the period, from actigraphy when available or sleep diary otherwise (End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))",
+  "type": "numeric",
+  "units": "minutes per night",
+  "forms": [
+    "actigraphy"
+  ],
+  "other": {
+    "labels_edited": "AvgDurSp_ib_w7;sleep_duration"
+  }
+}

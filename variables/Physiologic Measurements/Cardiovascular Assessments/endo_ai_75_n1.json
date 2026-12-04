@@ -1,0 +1,13 @@
+{
+  "id": "endo_ai_75_n1",
+  "display_name": "Augmentation index at HR 75",
+  "description": "EndoPAT augmentation index normalized to heart rate 75 bpm (AI@75) (assessed the morning after the PSG; End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "type": "numeric",
+  "units": "percent (%)",
+  "forms": [
+    "endopat"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

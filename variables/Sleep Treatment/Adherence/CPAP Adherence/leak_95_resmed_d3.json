@@ -1,0 +1,13 @@
+{
+  "id": "leak_95_resmed_d3",
+  "display_name": "CPAP 95th percentile leak",
+  "description": "Device-reported 95th percentile leak (End of optional open-label CPAP phase (daytime visit; nonrandomized, always last))",
+  "type": "numeric",
+  "units": "liters per minute (L/min)",
+  "forms": [
+    "cpap_device"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

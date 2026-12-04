@@ -1,0 +1,14 @@
+{
+  "id": "nsrr_minlvlsa",
+  "display_name": "Minimum oxygen saturation in sleep",
+  "description": "Harmonized by the NSRR team. <br><br>Mean of the two in-laboratory polysomnography nights. Missing values were discarded from the average. Source: :spo2nadir_n1:, :spo2nadir_n2:",
+  "type": "numeric",
+  "units": "percent (%)",
+  "labels": [
+    "minlvlsa_f1t1"
+  ],
+  "commonly_used": true,
+  "other": {
+    "labels_edited": null
+  }
+}

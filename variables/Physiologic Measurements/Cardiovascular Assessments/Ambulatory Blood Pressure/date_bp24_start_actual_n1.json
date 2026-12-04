@@ -1,0 +1,14 @@
+{
+  "id": "date_bp24_start_actual_n1",
+  "display_name": "ABPM start date",
+  "description": "Actual start date of the 24-hour ambulatory blood pressure recording (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm)). Expressed as days since the screening visit (date_d1 = 0); calendar dates removed for de-identification.",
+  "type": "integer",
+  "units": "days from index date",
+  "calculation": "converted to days since date_d1; time removed",
+  "forms": [
+    "abpm"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

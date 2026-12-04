@@ -1,0 +1,13 @@
+{
+  "id": "cpap_days_d3",
+  "display_name": "CPAP phase duration",
+  "description": "Days of CPAP opportunity: pap_end_date minus pap_start_date (REDCap calc)",
+  "type": "numeric",
+  "units": "days",
+  "forms": [
+    "cpap_device"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

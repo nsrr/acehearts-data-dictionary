@@ -1,0 +1,5 @@
+{
+  "id": "sagic_pheno",
+  "display_name": "SAGIC Phenotype Questionnaire",
+  "code_book": "sagic_pheno_questions.pdf"
+}

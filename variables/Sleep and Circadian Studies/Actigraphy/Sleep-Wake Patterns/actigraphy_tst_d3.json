@@ -1,0 +1,13 @@
+{
+  "id": "actigraphy_tst_d3",
+  "display_name": "Home sleep duration",
+  "description": "Mean nightly sleep duration at home during the period, from actigraphy when available or sleep diary otherwise (End of optional open-label CPAP phase (daytime visit; nonrandomized, always last))",
+  "type": "numeric",
+  "units": "minutes per night",
+  "forms": [
+    "actigraphy"
+  ],
+  "other": {
+    "labels_edited": "AvgDurSp_ib_w7;sleep_duration"
+  }
+}

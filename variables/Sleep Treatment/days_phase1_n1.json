@@ -1,0 +1,14 @@
+{
+  "id": "days_phase1_n1",
+  "display_name": "Treatment period 1 duration",
+  "description": "Duration of study-drug treatment period 1 in days (scheduled start of study drug to the overnight visit) (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "type": "integer",
+  "units": "days",
+  "calculation": "date_n1 minus scheduled start of study drug (scheduling sheet)",
+  "forms": [
+    "night_visit_1"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "vpassive_n_n1",
+  "display_name": "Vpassive - n windows",
+  "description": "Number of analysis windows/breaths contributing to the vpassive estimate (PUPbeta)",
+  "type": "integer",
+  "units": "counts",
+  "calculation": "Estimated by PUPbeta (frozen version 2025-06-27) from the NREM portion of the manually scored (Noxturnal) PSG; not a REDCap field",
+  "forms": [
+    "psg_endotype_file"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

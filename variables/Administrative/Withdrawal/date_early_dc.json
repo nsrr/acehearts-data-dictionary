@@ -1,0 +1,13 @@
+{
+  "id": "date_early_dc",
+  "display_name": "Early discontinuation date",
+  "description": "Date of early discontinuation, if applicable. Expressed as days since the screening visit (date_d1 = 0); calendar dates removed for de-identification.",
+  "type": "integer",
+  "units": "days from index date",
+  "forms": [
+    "study_completion"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

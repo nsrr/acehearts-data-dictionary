@@ -1,0 +1,13 @@
+{
+  "id": "srn_lab_k_d1",
+  "display_name": "Screening potassium",
+  "description": "Serum potassium at screening (Screening visit (Day 1; reference date for all day-offsets))",
+  "type": "numeric",
+  "units": "millimoles per liter (mmol/L)",
+  "forms": [
+    "day_visit_1"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

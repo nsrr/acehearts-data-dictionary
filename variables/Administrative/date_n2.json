@@ -1,0 +1,13 @@
+{
+  "id": "date_n2",
+  "display_name": "Overnight visit 2 date",
+  "description": "Date of the end-of-period-2 overnight laboratory visit (polysomnography). Expressed as days since the screening visit (date_d1 = 0); calendar dates removed for de-identification.",
+  "type": "integer",
+  "units": "days from index date",
+  "forms": [
+    "night_visit_2"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

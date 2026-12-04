@@ -1,0 +1,13 @@
+{
+  "id": "likert_cont_drug_n2",
+  "display_name": "Willingness to continue study drug",
+  "description": "Willingness to continue the study drug if offered by the participant's sleep provider (5-point Likert) (completed in the evening before the PSG; End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))",
+  "type": "choices",
+  "domain": "likert5",
+  "forms": [
+    "rcsq_sss"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

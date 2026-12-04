@@ -1,0 +1,13 @@
+{
+  "id": "weight_kg_n2",
+  "display_name": "Weight",
+  "description": "Body weight measured at visit, evening before the PSG (vs. the _am variable measured the morning after) (End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))",
+  "type": "numeric",
+  "units": "kilograms (kg)",
+  "forms": [
+    "night_visit_2"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

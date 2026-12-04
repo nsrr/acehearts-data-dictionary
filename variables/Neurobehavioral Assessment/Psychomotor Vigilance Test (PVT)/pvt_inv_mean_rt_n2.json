@@ -1,0 +1,14 @@
+{
+  "id": "pvt_inv_mean_rt_n2",
+  "display_name": "PVT response speed",
+  "description": "PVT mean reciprocal reaction time (response speed; prespecified secondary outcome; higher = better) (assessed the morning after the PSG; End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))",
+  "type": "numeric",
+  "units": "per second (1/s)",
+  "calculation": "Computed from raw PVT output files following Basner & Dinges (Sleep 2011;34:581-91; PMID 21532951): lapses = reaction times >=500 ms; lapses retained in reaction-time metrics",
+  "forms": [
+    "pvt_file"
+  ],
+  "other": {
+    "labels_edited": "pvt"
+  }
+}

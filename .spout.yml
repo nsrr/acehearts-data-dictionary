@@ -1,3 +1,14 @@
 slug: acehearts
 visit: visit
-charts: []
+charts:
+- chart: rand_arm
+  title: Treatment Arm
+- chart: sex
+  title: Sex
+- chart: race
+  title: Race
+webservers:
+  - name: production
+    url: https://sleepdata.org
+  - name: staging
+    url: https://preview.sleepdata.org

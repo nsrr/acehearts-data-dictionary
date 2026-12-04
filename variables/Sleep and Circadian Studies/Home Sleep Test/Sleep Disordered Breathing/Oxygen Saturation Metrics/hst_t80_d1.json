@@ -1,0 +1,13 @@
+{
+  "id": "hst_t80_d1",
+  "display_name": "Screening HSAT time SpO2<80%",
+  "description": "Percentage of monitoring time with SpO2 <80% on the screening home sleep apnea test (Screening visit (Day 1; reference date for all day-offsets))",
+  "type": "numeric",
+  "units": "percent (%)",
+  "forms": [
+    "hst_results"
+  ],
+  "other": {
+    "labels_edited": "pctlt80;pctdurrd_salt80"
+  }
+}

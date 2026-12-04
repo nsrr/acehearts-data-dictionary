@@ -1,0 +1,12 @@
+{
+  "id": "bp24_aasi_n2",
+  "display_name": "Ambulatory arterial stiffness index",
+  "description": "AASI: 1 minus the regression slope of diastolic on systolic ABPM readings (End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))",
+  "type": "numeric",
+  "forms": [
+    "abpm"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

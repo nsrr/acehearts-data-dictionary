@@ -1,0 +1,13 @@
+{
+  "id": "map24_wake_n1",
+  "display_name": "Wake-period mean BP",
+  "description": "Mean BP during the wake period (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "type": "numeric",
+  "units": "millimeters of mercury (mmHg)",
+  "forms": [
+    "abpm"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

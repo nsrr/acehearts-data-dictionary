@@ -1,0 +1,17 @@
+{
+  "id": "promis_sda_t_n2",
+  "display_name": "PROMIS Sleep Disturbance Short Form 8a: T-score (end of treatment period 2)",
+  "description": "Calculated - T-score for the PROMIS Sleep Disturbance Short Form 8a. Each item ranges from 1 to 5. The raw score is the sum of 8 items, and the T-score is identified by looking up total raw score in a T-score table (auto-scored in REDCap). T-scores are referenced to the US general population (mean 50, SD 10); higher = more disturbance. A T-score >= 60 corresponded to significant sleep problems (roughly >= 1 SD worse than average). [Yu L et al, 2012 (PMID: 22250775)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3261577/)<br><br>Completed in the evening before the PSG. End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm).<br><br>[Search for all PROMIS Sleep Disturbance variables within this dataset](https://sleepdata.org/datasets/acehearts/variables?search=promis_sda)",
+  "type": "numeric",
+  "calculation": "REDCap auto-scored T-score",
+  "labels": [
+    "promissd_total",
+    "promissd"
+  ],
+  "forms": [
+    "promis_sda_8a"
+  ],
+  "other": {
+    "labels_edited": "promissd_total;promissd"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "oai_flow_resmed_d3",
+  "display_name": "Device obstructive apnea index",
+  "description": "Device-reported obstructive apnea index (End of optional open-label CPAP phase (daytime visit; nonrandomized, always last))",
+  "type": "numeric",
+  "units": "number of events per hour",
+  "forms": [
+    "cpap_device"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

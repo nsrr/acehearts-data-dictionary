@@ -1,0 +1,14 @@
+{
+  "id": "artht_n1",
+  "display_name": "Arousal threshold (transformed)",
+  "description": "Normality-transformed arousal threshold: 100+100*sqrt(ArTH/100-1) (PUPbeta estimate from the NREM portion of the PSG; End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "type": "numeric",
+  "units": "percent of eupneic ventilation (%Veupnea)",
+  "calculation": "Estimated by PUPbeta (frozen version 2025-06-27) from the NREM portion of the manually scored (Noxturnal) PSG; not a REDCap field",
+  "forms": [
+    "psg_endotype_file"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

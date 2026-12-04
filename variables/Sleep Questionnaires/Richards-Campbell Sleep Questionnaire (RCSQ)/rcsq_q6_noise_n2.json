@@ -1,0 +1,16 @@
+{
+  "id": "rcsq_q6_noise_n2",
+  "display_name": "Richards-Campbell Sleep Questionnaire (RCSQ): Noise (end of treatment period 2)",
+  "description": "Item from the Richards-Campbell Sleep Questionnaire (RCSQ). Supplemental item: perceived nighttime noise level, rated from very quiet (100) to very noisy (0), on a 0-100 visual analog scale; higher = quieter. [Richards, K. C., O'Sullivan, P. S., & Phillips, R. L. 2000](https://doi.org/10.1037/t66848-000)<br><br>Assessed the morning after the PSG. End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm).<br><br>[Search for all RCSQ variables within this dataset](https://sleepdata.org/datasets/acehearts/variables?search=rcsq)",
+  "type": "numeric",
+  "labels": [
+    "rcsq_06noise",
+    "rcsq"
+  ],
+  "forms": [
+    "rcsq_sss"
+  ],
+  "other": {
+    "labels_edited": "rcsq_06noise;rcsq"
+  }
+}

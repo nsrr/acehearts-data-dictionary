@@ -1,0 +1,27 @@
+[
+  {
+    "value": "Definitely",
+    "display_name": "Definitely (5)",
+    "description": ""
+  },
+  {
+    "value": "Probably",
+    "display_name": "Probably (4)",
+    "description": ""
+  },
+  {
+    "value": "Unsure",
+    "display_name": "Unsure (3)",
+    "description": ""
+  },
+  {
+    "value": "Probably Not",
+    "display_name": "Probably not (2)",
+    "description": ""
+  },
+  {
+    "value": "Definitely Not",
+    "display_name": "Definitely not (1)",
+    "description": ""
+  }
+]

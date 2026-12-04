@@ -1,0 +1,13 @@
+{
+  "id": "sgc_dm",
+  "display_name": "History of diabetes",
+  "description": "Self-reported physician diagnosis of diabetes (SAGIC phenotype questionnaire, screening visit / Day 1)",
+  "type": "choices",
+  "domain": "yesno",
+  "forms": [
+    "sagic_pheno"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "days_used_d3",
+  "display_name": "Days CPAP used",
+  "description": "Number of days with any CPAP use (End of optional open-label CPAP phase (daytime visit; nonrandomized, always last))",
+  "type": "numeric",
+  "units": "days",
+  "forms": [
+    "cpap_device"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

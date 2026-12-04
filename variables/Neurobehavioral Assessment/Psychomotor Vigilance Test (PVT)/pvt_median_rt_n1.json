@@ -1,0 +1,14 @@
+{
+  "id": "pvt_median_rt_n1",
+  "display_name": "PVT median reaction time",
+  "description": "PVT median reaction time (assessed the morning after the PSG; End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "type": "numeric",
+  "units": "milliseconds (ms)",
+  "calculation": "Computed from raw PVT output files following Basner & Dinges (Sleep 2011;34:581-91; PMID 21532951): lapses = reaction times >=500 ms; lapses retained in reaction-time metrics",
+  "forms": [
+    "pvt_file"
+  ],
+  "other": {
+    "labels_edited": "pvt"
+  }
+}

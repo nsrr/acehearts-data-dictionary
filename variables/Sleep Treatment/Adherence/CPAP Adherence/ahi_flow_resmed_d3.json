@@ -1,0 +1,13 @@
+{
+  "id": "ahi_flow_resmed_d3",
+  "display_name": "Device residual AHI",
+  "description": "Device-reported residual apnea-hypopnea index during CPAP use (End of optional open-label CPAP phase (daytime visit; nonrandomized, always last))",
+  "type": "numeric",
+  "units": "number of events per hour",
+  "forms": [
+    "cpap_device"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

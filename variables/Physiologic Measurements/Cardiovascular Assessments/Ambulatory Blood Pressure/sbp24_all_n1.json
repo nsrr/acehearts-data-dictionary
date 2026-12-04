@@ -1,0 +1,13 @@
+{
+  "id": "sbp24_all_n1",
+  "display_name": "24-h systolic BP",
+  "description": "24-hour mean systolic blood pressure (Spacelabs 90217A ABPM) (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "type": "numeric",
+  "units": "millimeters of mercury (mmHg)",
+  "forms": [
+    "abpm"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

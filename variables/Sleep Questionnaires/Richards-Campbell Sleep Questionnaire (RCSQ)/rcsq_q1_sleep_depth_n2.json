@@ -1,0 +1,16 @@
+{
+  "id": "rcsq_q1_sleep_depth_n2",
+  "display_name": "Richards-Campbell Sleep Questionnaire (RCSQ): Sleep depth (end of treatment period 2)",
+  "description": "Item from the Richards-Campbell Sleep Questionnaire (RCSQ). Perceived sleep depth, rated from deep sleep (100) to light sleep (0), on a 0-100 visual analog scale; higher = better perceived sleep. [Richards, K. C., O'Sullivan, P. S., & Phillips, R. L. 2000](https://doi.org/10.1037/t66848-000)<br><br>Assessed the morning after the PSG. End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm).<br><br>[Search for all RCSQ variables within this dataset](https://sleepdata.org/datasets/acehearts/variables?search=rcsq)",
+  "type": "numeric",
+  "labels": [
+    "rcsq_01sleepdepth",
+    "rcsq"
+  ],
+  "forms": [
+    "rcsq_sss"
+  ],
+  "other": {
+    "labels_edited": "rcsq_01sleepdepth;rcsq"
+  }
+}

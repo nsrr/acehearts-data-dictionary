@@ -1,0 +1,13 @@
+{
+  "id": "dbp24_sleep_n1",
+  "display_name": "Sleep-period diastolic BP",
+  "description": "Mean diastolic BP during the sleep period (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "type": "numeric",
+  "units": "millimeters of mercury (mmHg)",
+  "forms": [
+    "abpm"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

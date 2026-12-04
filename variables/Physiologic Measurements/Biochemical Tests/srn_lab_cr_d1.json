@@ -1,0 +1,13 @@
+{
+  "id": "srn_lab_cr_d1",
+  "display_name": "Screening creatinine",
+  "description": "Serum creatinine at screening (Screening visit (Day 1; reference date for all day-offsets))",
+  "type": "numeric",
+  "units": "milligrams per deciliter (mg/dL)",
+  "forms": [
+    "day_visit_1"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

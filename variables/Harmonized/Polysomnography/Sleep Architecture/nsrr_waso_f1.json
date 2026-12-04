@@ -1,0 +1,15 @@
+{
+  "id": "nsrr_waso_f1",
+  "display_name": "Wake After Sleep Onset: the total duration being awake between sleep onset and lights-on/out-bed time from polysomnography",
+  "description": "Harmonized by the NSRR team. <br><br>Mean of the two in-laboratory polysomnography nights. Missing values were discarded from the average. Source: :waso_n1:, :waso_n2:",
+  "type": "numeric",
+  "units": "minutes (min)",
+  "labels": [
+    "ttldurws_f1t1",
+    "waso"
+  ],
+  "commonly_used": true,
+  "other": {
+    "labels_edited": null
+  }
+}

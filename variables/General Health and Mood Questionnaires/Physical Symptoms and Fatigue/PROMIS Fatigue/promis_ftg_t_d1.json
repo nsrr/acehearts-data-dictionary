@@ -1,0 +1,17 @@
+{
+  "id": "promis_ftg_t_d1",
+  "display_name": "PROMIS Fatigue Short Form 8a: T-score (screening visit)",
+  "description": "Calculated - T-score for the PROMIS Fatigue Short Form 8a. Each item ranges from 1 to 5. The raw score is the sum of 8 items, and the T-score is identified by looking up total raw score in a T-score table (auto-scored in REDCap). T-scores are referenced to the US general population (mean 50, SD 10). Higher score indicates more fatigue. [Cella D et al, 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC2965562/)<br><br>Added to the protocol 2024-01-08; available for a subset of participants. Screening visit (Day 1; reference date for all day-offsets).<br><br>[Search for all PROMIS Fatigue variables within this dataset](https://sleepdata.org/datasets/acehearts/variables?search=promis_ftg)",
+  "type": "numeric",
+  "calculation": "REDCap auto-scored T-score",
+  "labels": [
+    "promisfatigue_tscore",
+    "promisf"
+  ],
+  "forms": [
+    "promis_fatigue_8a"
+  ],
+  "other": {
+    "labels_edited": "promisfatigue_tscore;promisf"
+  }
+}

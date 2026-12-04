@@ -1,0 +1,13 @@
+{
+  "id": "fn2_n2",
+  "display_name": "Fraction N2 sleep",
+  "description": "Proportion of total sleep time in stage N2 (0-1); computed by PUPbeta from the manually scored PSG (End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))",
+  "type": "numeric",
+  "calculation": "Computed by PUPbeta (frozen version 2025-06-27) from the manually scored (Noxturnal) PSG; not a REDCap field",
+  "forms": [
+    "psg_endotype_file"
+  ],
+  "other": {
+    "labels_edited": "pctdursp_s2_f1t1"
+  }
+}

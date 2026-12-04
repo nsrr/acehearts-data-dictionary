@@ -1,0 +1,14 @@
+{
+  "id": "vactive_n1",
+  "display_name": "Vactive",
+  "description": "Ventilation at the arousal-threshold level of drive (PUPbeta estimate from the NREM portion of the PSG; End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "type": "numeric",
+  "units": "percent of eupneic ventilation (%Veupnea)",
+  "calculation": "Estimated by PUPbeta (frozen version 2025-06-27) from the NREM portion of the manually scored (Noxturnal) PSG; not a REDCap field",
+  "forms": [
+    "psg_endotype_file"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

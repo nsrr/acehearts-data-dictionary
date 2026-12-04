@@ -1,0 +1,14 @@
+{
+  "id": "neck_am_n1",
+  "display_name": "Morning neck circumference",
+  "description": "Neck circumference, morning after the overnight visit (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "type": "numeric",
+  "units": "centimeters (cm)",
+  "calculation": "Renamed",
+  "forms": [
+    "night_visit_1"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

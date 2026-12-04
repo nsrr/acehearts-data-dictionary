@@ -1,0 +1,13 @@
+{
+  "id": "calf_r_d3",
+  "display_name": "Right calf circumference",
+  "description": "Right calf circumference (End of optional open-label CPAP phase (daytime visit; nonrandomized, always last))",
+  "type": "numeric",
+  "units": "centimeters (cm)",
+  "forms": [
+    "day_visit_3"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "max_pressure_d3",
+  "display_name": "CPAP maximum pressure setting",
+  "description": "Auto-CPAP maximum pressure setting (End of optional open-label CPAP phase (daytime visit; nonrandomized, always last))",
+  "type": "numeric",
+  "units": "centimeters of water (cmH2O)",
+  "forms": [
+    "cpap_device"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

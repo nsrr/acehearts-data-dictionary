@@ -1,0 +1,11 @@
+{
+  "id": "visit",
+  "display_name": "Analytic Dataset",
+  "description": "",
+  "type": "choices",
+  "domain": "visit",
+  "commonly_used": true,
+  "other": {
+    "labels_edited": null
+  }
+}

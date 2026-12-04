@@ -1,0 +1,17 @@
+{
+  "id": "ess_n1",
+  "display_name": "Epworth Sleepiness Scale (ESS): Total score (end of treatment period 1)",
+  "description": "Calculated - Total score based on an 8-item questionnaires ranking likelihood of dozing off [Johns MW 1991 (PubMed ID: 1798888)](https://www.ncbi.nlm.nih.gov/pubmed/1798888). Scale 0-3 for individual items; 0 to 24 for overall score. Higher = sleepier.<br><br>Recall period adapted to the preceding 7 days. Completed in the evening before the PSG. End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm).<br><br>[Search for all ESS variables within this dataset](https://sleepdata.org/datasets/acehearts/variables?search=ess)",
+  "type": "numeric",
+  "calculation": "REDCap calc: sum of ess1_reading_v2..ess8_traffic_v2",
+  "labels": [
+    "ess_total",
+    "epworth"
+  ],
+  "forms": [
+    "ess_7day"
+  ],
+  "other": {
+    "labels_edited": "ess_total;epworth;SleepHealth_alertness"
+  }
+}

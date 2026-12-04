@@ -1,0 +1,14 @@
+{
+  "id": "avg_sbp_d1",
+  "display_name": "Office systolic BP",
+  "description": "Mean of seated office systolic blood pressure measurements (after 3-5 min rest; 2+ readings 1-2 min apart) (Screening visit (Day 1; reference date for all day-offsets))",
+  "type": "numeric",
+  "units": "millimeters of mercury (mmHg)",
+  "calculation": "REDCap calc: mean of sbp1_d1, sbp2_d1",
+  "forms": [
+    "day_visit_1"
+  ],
+  "other": {
+    "labels_edited": "bp_systolic"
+  }
+}

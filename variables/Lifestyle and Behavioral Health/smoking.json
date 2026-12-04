@@ -1,0 +1,13 @@
+{
+  "id": "smoking",
+  "display_name": "Smoking status",
+  "description": "Self-reported smoking status (Social History questionnaire, screening visit / Day 1)",
+  "type": "choices",
+  "domain": "smoking",
+  "forms": [
+    "social_history"
+  ],
+  "other": {
+    "labels_edited": "smoking"
+  }
+}

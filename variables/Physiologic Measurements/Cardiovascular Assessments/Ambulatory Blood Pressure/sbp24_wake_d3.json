@@ -1,0 +1,13 @@
+{
+  "id": "sbp24_wake_d3",
+  "display_name": "Wake-period systolic BP",
+  "description": "Mean systolic BP during the wake period (06:00-22:00) (End of optional open-label CPAP phase (daytime visit; nonrandomized, always last))",
+  "type": "numeric",
+  "units": "millimeters of mercury (mmHg)",
+  "forms": [
+    "abpm"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

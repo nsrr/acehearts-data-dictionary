@@ -1,0 +1,13 @@
+{
+  "id": "endo_ai_n2",
+  "display_name": "Augmentation index",
+  "description": "EndoPAT-derived augmentation index (arterial wave reflection/stiffness) (assessed the morning after the PSG; End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))",
+  "type": "numeric",
+  "units": "percent (%)",
+  "forms": [
+    "endopat"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

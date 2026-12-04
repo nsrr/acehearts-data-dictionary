@@ -1,0 +1,5 @@
+{
+  "id": "ess_7day",
+  "display_name": "Epworth Sleepiness Scale (past 7 days)",
+  "code_book": "ess_past_7_days.pdf"
+}

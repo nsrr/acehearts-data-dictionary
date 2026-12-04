@@ -1,0 +1,13 @@
+{
+  "id": "fhypopneas_n1",
+  "display_name": "Fraction of events that are hypopneas",
+  "description": "Proportion of all scored respiratory events that are hypopneas (0-1); computed by PUPbeta from the manually scored PSG (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "type": "numeric",
+  "calculation": "Computed by PUPbeta (frozen version 2025-06-27) from the manually scored (Noxturnal) PSG; not a REDCap field",
+  "forms": [
+    "psg_endotype_file"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "date_d3",
+  "display_name": "CPAP-phase visit date",
+  "description": "Date of the daytime visit at the end of the optional CPAP phase. Expressed as days since the screening visit (date_d1 = 0); calendar dates removed for de-identification.",
+  "type": "integer",
+  "units": "days from index date",
+  "calculation": "Converted to days since date_d1; time removed",
+  "forms": [
+    "day_visit_3"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "sbp24_wake_n1",
+  "display_name": "Wake-period systolic BP",
+  "description": "Mean systolic BP during the wake period (06:00-22:00) (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "type": "numeric",
+  "units": "millimeters of mercury (mmHg)",
+  "forms": [
+    "abpm"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

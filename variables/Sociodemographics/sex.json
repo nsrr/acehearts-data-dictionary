@@ -1,0 +1,14 @@
+{
+  "id": "sex",
+  "display_name": "Sex",
+  "description": "Self-reported sex (online/phone pre-screening survey)",
+  "type": "choices",
+  "domain": "sex",
+  "commonly_used": true,
+  "forms": [
+    "eligibility_demographics"
+  ],
+  "other": {
+    "labels_edited": "sex"
+  }
+}

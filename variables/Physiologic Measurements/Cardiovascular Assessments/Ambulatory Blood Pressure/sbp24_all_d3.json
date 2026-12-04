@@ -1,0 +1,13 @@
+{
+  "id": "sbp24_all_d3",
+  "display_name": "24-h systolic BP",
+  "description": "24-hour mean systolic blood pressure (Spacelabs 90217A ABPM) (End of optional open-label CPAP phase (daytime visit; nonrandomized, always last))",
+  "type": "numeric",
+  "units": "millimeters of mercury (mmHg)",
+  "forms": [
+    "abpm"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

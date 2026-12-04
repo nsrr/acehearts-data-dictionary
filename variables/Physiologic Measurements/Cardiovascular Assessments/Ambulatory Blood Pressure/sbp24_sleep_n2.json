@@ -1,0 +1,13 @@
+{
+  "id": "sbp24_sleep_n2",
+  "display_name": "Sleep-period systolic BP",
+  "description": "Mean systolic BP during the sleep period (22:00-06:00) (End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))",
+  "type": "numeric",
+  "units": "millimeters of mercury (mmHg)",
+  "forms": [
+    "abpm"
+  ],
+  "other": {
+    "labels_edited": null
+  }
+}

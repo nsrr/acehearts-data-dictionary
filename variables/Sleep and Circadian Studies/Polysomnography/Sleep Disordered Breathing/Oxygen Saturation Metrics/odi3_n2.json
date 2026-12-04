@@ -1,0 +1,14 @@
+{
+  "id": "odi3_n2",
+  "display_name": "Odi 3%",
+  "description": "Oxygen desaturation index, >=3% desaturations per hour of sleep; computed by PUPbeta from the manually scored PSG (End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))",
+  "type": "numeric",
+  "units": "number of events per hour",
+  "calculation": "Computed by PUPbeta (frozen version 2025-06-27) from the manually scored (Noxturnal) PSG; not a REDCap field",
+  "forms": [
+    "psg_endotype_file"
+  ],
+  "other": {
+    "labels_edited": "phrnumds_dsge3_f1t1"
+  }
+}

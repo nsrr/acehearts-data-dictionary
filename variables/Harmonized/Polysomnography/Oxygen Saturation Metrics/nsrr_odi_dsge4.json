@@ -1,0 +1,14 @@
+{
+  "id": "nsrr_odi_dsge4",
+  "display_name": "Oxygen Desaturation Index: number of >= 4% oxygen desaturations per hour of sleep from polysomnography",
+  "description": "Harmonized by the NSRR team. <br><br>Mean of the two in-laboratory polysomnography nights. Missing values were discarded from the average. Source: :odi4_n1:, :odi4_n2:",
+  "type": "numeric",
+  "units": "number of events per hour",
+  "labels": [
+    "phrnumds_dsge4_f1t1"
+  ],
+  "commonly_used": true,
+  "other": {
+    "labels_edited": null
+  }
+}
