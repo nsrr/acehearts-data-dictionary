@@ -6,8 +6,5 @@
   "units": "centimeters (cm)",
   "forms": [
     "night_visit_1"
-  ],
-  "other": {
-    "labels_edited": null
-  }
+  ]
 }

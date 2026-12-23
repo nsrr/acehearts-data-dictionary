@@ -18,10 +18,6 @@ write_csv(data,
           na = "")
 
 ######################################harmonized dataset##########################
-#   BMI : in-office BMI at screening (bmi_d1)
-#   BP  : mean of evening + morning office BP at n1 and n2 (up to 4 readings)
-#   PSG : mean of the n1 and n2 PSG values (either night alone if one is missing)
-
 # mean of the available values in each row; NA if none are available
 avg_available <- function(...) {
   m <- rowMeans(cbind(...), na.rm = TRUE)
@@ -29,73 +25,86 @@ avg_available <- function(...) {
   m
 }
 
-harmonized_data <- data[, c("record_id", "visit", "age", "sex", "race", "hispanic", "smoking", "bmi_d1",
-                            "avg_sbp_pm_n1", "avg_sbp_am_n1", "avg_sbp_pm_n2", "avg_sbp_am_n2",
-                            "avg_dbp_pm_n1", "avg_dbp_am_n1", "avg_dbp_pm_n2", "avg_dbp_am_n2",
-                            "ahi_n1", "ahi_n2", "ahi4_n1", "ahi4_n2",
-                            "spo2mean_n1", "spo2mean_n2", "spo2nadir_n1", "spo2nadir_n2",
-                            "odi3_n1", "odi3_n2", "odi4_n1", "odi4_n2", "t90_n1", "t90_n2",
-                            "tst_n1", "tst_n2", "waso_n1", "waso_n2",
-                            "fn1_n1", "fn1_n2", "fn2_n1", "fn2_n2", "fn3_n1", "fn3_n2",
-                            "frem_n1", "frem_n2", "ari_n1", "ari_n2",
-                            "eventdurationmean4_n1", "eventdurationmean4_n2")] %>%
+# night-specific variables: each has an _n1 and _n2 version
+night_vars <- c("avg_sbp_pm", "avg_sbp_am", "avg_dbp_pm", "avg_dbp_am",
+                "ahi", "ahi4", "spo2mean", "spo2nadir", "odi3", "odi4", "t90",
+                "tst", "waso", "fn1", "fn2", "fn3", "frem", "ari", "eventdurationmean4")
+
+# visit 1 = screening: participant-level and Day 1 values
+harmonized_screening <- data[, c("record_id", "age", "sex", "race", "hispanic", "smoking", "bmi_d1")] %>%
   mutate(nsrrid = record_id,
-                nsrr_age = age,
-                # TODO: replace the placeholder codes with the sex domain values
-                nsrr_sex = case_when(
-                  sex == "Male" ~ "male",
-                  sex == "Female" ~ "female",
-                  TRUE ~ "not reported"
-                ),
-                nsrr_race = case_when(
-                  race == "White" ~ "white",
-                  race == "Black or African American" ~ "black or african american",
-                  race == "Asian" ~ "asian",
-                  race == "More Than One Race" ~ "multiple",
-                  TRUE ~ "not reported"
-                ),
-                nsrr_ethnicity = case_when(
-                  hispanic == 1 ~ "hispanic or latino",
-                  hispanic == 0 ~ "not hispanic or latino",
-                  TRUE ~ "not reported"
-                ),
-                nsrr_ever_smoker = case_when(
-                  smoking %in% c("Former", "Current") ~ "yes",
-                  smoking == "Never" ~ "no",
-                  TRUE ~ "not reported"
-                ),
-                nsrr_current_smoker = case_when(
-                  smoking == "Current" ~ "yes",
-                  smoking %in% c("Former", "Never") ~ "no",
-                  TRUE ~ "not reported"
-                ),
-                nsrr_bmi = bmi_d1,
-                nsrr_bp_systolic = avg_available(avg_sbp_pm_n1, avg_sbp_am_n1, avg_sbp_pm_n2, avg_sbp_am_n2),
-                nsrr_bp_diastolic = avg_available(avg_dbp_pm_n1, avg_dbp_am_n1, avg_dbp_pm_n2, avg_dbp_am_n2),
-                nsrr_ahi_hp3r_aasm15 = avg_available(ahi_n1, ahi_n2),     # >=30% flow, >=3% desat or arousal
-                nsrr_ahi_hp4u_aasm15 = avg_available(ahi4_n1, ahi4_n2),   # >=30% flow, >=4% desat
-                nsrr_avglvlsa = avg_available(spo2mean_n1, spo2mean_n2),
-                nsrr_minlvlsa = avg_available(spo2nadir_n1, spo2nadir_n2),
-                nsrr_odi_dsge3 = avg_available(odi3_n1, odi3_n2),
-                nsrr_odi_dsge4 = avg_available(odi4_n1, odi4_n2),
-                nsrr_pctdursp_salt90 = avg_available(t90_n1, t90_n2),
-                nsrr_tst_f1 = avg_available(tst_n1, tst_n2),
-                nsrr_waso_f1 = avg_available(waso_n1, waso_n2),
-                nsrr_pctdursp_s1 = avg_available(fn1_n1, fn1_n2) * 100,   # source is a fraction (0-1)
-                nsrr_pctdursp_s2 = avg_available(fn2_n1, fn2_n2) * 100,
-                nsrr_pctdursp_s3 = avg_available(fn3_n1, fn3_n2) * 100,
-                nsrr_pctdursp_sr = avg_available(frem_n1, frem_n2) * 100,
-                nsrr_phrnumar_f1 = avg_available(ari_n1, ari_n2),
-                nsrr_avgdurah_hp4u = avg_available(eventdurationmean4_n1, eventdurationmean4_n2)
-  ) %>%
+         visit = 1L,
+         nsrr_age = age,
+         nsrr_sex = case_when(
+           sex == "Male" ~ "male",
+           sex == "Female" ~ "female",
+           TRUE ~ "not reported"
+         ),
+         nsrr_race = case_when(
+           race == "White" ~ "white",
+           race == "Black or African American" ~ "black or african american",
+           race == "Asian" ~ "asian",
+           race == "More Than One Race" ~ "multiple",
+           TRUE ~ "not reported"
+         ),
+         nsrr_ethnicity = case_when(
+           hispanic == 1 ~ "hispanic or latino",
+           hispanic == 0 ~ "not hispanic or latino",
+           TRUE ~ "not reported"
+         ),
+         nsrr_ever_smoker = case_when(
+           smoking %in% c("Former", "Current") ~ "yes",
+           smoking == "Never" ~ "no",
+           TRUE ~ "not reported"
+         ),
+         nsrr_current_smoker = case_when(
+           smoking == "Current" ~ "yes",
+           smoking %in% c("Former", "Never") ~ "no",
+           TRUE ~ "not reported"
+         ),
+         nsrr_bmi = bmi_d1
+  )
+
+# visit 2 = PSG night 1 (_n1), visit 3 = PSG night 2 (_n2)
+harmonized_nights <- data[, c("record_id", paste0(rep(night_vars, each = 2), c("_n1", "_n2")))] %>%
+  tidyr::pivot_longer(cols = dplyr::matches("_n[12]$"),
+                      names_to = c(".value", "night"),
+                      names_pattern = "^(.*)_n([12])$") %>%
+  mutate(nsrrid = record_id,
+         visit = as.integer(night) + 1L,                              # night 1 -> 2, night 2 -> 3
+         nsrr_bp_systolic = avg_available(avg_sbp_pm, avg_sbp_am),    # evening before + morning after that night
+         nsrr_bp_diastolic = avg_available(avg_dbp_pm, avg_dbp_am),
+         nsrr_ahi_hp3r_aasm15 = ahi,                                  # >=30% flow, >=3% desat or arousal
+         nsrr_ahi_hp4u_aasm15 = ahi4,                                 # >=30% flow, >=4% desat
+         nsrr_avglvlsa = spo2mean,
+         nsrr_minlvlsa = spo2nadir,
+         nsrr_odi_dsge3 = odi3,
+         nsrr_odi_dsge4 = odi4,
+         nsrr_pctdursp_salt90 = t90,
+         nsrr_tst_f1 = tst,
+         nsrr_waso_f1 = waso,
+         nsrr_pctdursp_s1 = fn1 * 100,                                # source is a fraction (0-1)
+         nsrr_pctdursp_s2 = fn2 * 100,
+         nsrr_pctdursp_s3 = fn3 * 100,
+         nsrr_pctdursp_sr = frem * 100,
+         nsrr_phrnumar_f1 = ari,
+         nsrr_avgdurah_hp4u = eventdurationmean4
+  )
+
+harmonized_data <- bind_rows(harmonized_screening, harmonized_nights) %>%
+  arrange(nsrrid, visit) %>%
   select(nsrrid, visit, nsrr_age, nsrr_race, nsrr_sex, nsrr_ethnicity,
-                nsrr_ever_smoker, nsrr_current_smoker, nsrr_bmi,
-                nsrr_bp_systolic, nsrr_bp_diastolic,
-                nsrr_ahi_hp3r_aasm15, nsrr_ahi_hp4u_aasm15,
-                nsrr_avglvlsa, nsrr_minlvlsa, nsrr_odi_dsge3, nsrr_odi_dsge4,
-                nsrr_pctdursp_salt90, nsrr_tst_f1, nsrr_waso_f1,
-                nsrr_pctdursp_s1, nsrr_pctdursp_s2, nsrr_pctdursp_s3, nsrr_pctdursp_sr,
-                nsrr_phrnumar_f1, nsrr_avgdurah_hp4u)
+         nsrr_ever_smoker, nsrr_current_smoker, nsrr_bmi,
+         nsrr_bp_systolic, nsrr_bp_diastolic,
+         nsrr_ahi_hp3r_aasm15, nsrr_ahi_hp4u_aasm15,
+         nsrr_avglvlsa, nsrr_minlvlsa, nsrr_odi_dsge3, nsrr_odi_dsge4,
+         nsrr_pctdursp_salt90, nsrr_tst_f1, nsrr_waso_f1,
+         nsrr_pctdursp_s1, nsrr_pctdursp_s2, nsrr_pctdursp_s3, nsrr_pctdursp_sr,
+         nsrr_phrnumar_f1, nsrr_avgdurah_hp4u) %>%
+  # round all numeric values to 1 decimal
+  mutate(across(where(is.numeric) & !c(nsrrid, visit), ~ round(.x, 1))) %>%
+  # drop rows with no values other than the keys (e.g., a missed PSG night)
+  filter(if_any(-c(nsrrid, visit), ~ !is.na(.x) & trimws(as.character(.x)) != ""))
 
 write_csv(harmonized_data,
           file.path(out_dir, paste0("acehearts-harmonized-dataset-", ver, ".csv")),

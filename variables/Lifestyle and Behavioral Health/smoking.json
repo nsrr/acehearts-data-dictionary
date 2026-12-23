@@ -6,8 +6,5 @@
   "domain": "smoking",
   "forms": [
     "social_history"
-  ],
-  "other": {
-    "labels_edited": "smoking"
-  }
+  ]
 }

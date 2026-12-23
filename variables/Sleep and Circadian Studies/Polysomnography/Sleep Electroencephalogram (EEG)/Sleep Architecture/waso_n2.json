@@ -1,14 +1,15 @@
 {
   "id": "waso_n2",
-  "display_name": "Wake after sleep onset",
+  "display_name": "Wake after sleep onset from type I polysomnography",
   "description": "Wake after sleep onset; computed by PUPbeta from the manually scored PSG (End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))",
   "type": "numeric",
   "units": "minutes (min)",
   "calculation": "Computed by PUPbeta (frozen version 2025-06-27) from the manually scored (Noxturnal) PSG; not a REDCap field",
+  "labels": [
+    "ttldurws_f1t1",
+    "waso"
+  ],
   "forms": [
     "psg_endotype_file"
-  ],
-  "other": {
-    "labels_edited": "ttldurws_f1t1;waso"
-  }
+  ]
 }

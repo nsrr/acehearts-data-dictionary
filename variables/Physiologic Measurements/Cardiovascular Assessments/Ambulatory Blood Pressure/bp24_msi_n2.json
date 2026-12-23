@@ -1,13 +1,13 @@
 {
   "id": "bp24_msi_n2",
   "display_name": "Morning surge",
-  "description": "Morning blood pressure surge index from ABPM (End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))",
+  "description": "Morning blood pressure surge index from ABPM (End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))<br><br>[Search for all 24-hour ambulatory blood pressure variables within this dataset](https://sleepdata.org/datasets/acehearts/variables?search=acehearts_24hr_ambulatory_bp)",
   "type": "numeric",
   "units": "millimeters of mercury (mmHg)",
+  "labels": [
+    "acehearts_24hr_ambulatory_bp"
+  ],
   "forms": [
     "abpm"
-  ],
-  "other": {
-    "labels_edited": null
-  }
+  ]
 }

@@ -1,13 +1,13 @@
 {
   "id": "bp24_msi_d3",
   "display_name": "Morning surge",
-  "description": "Morning blood pressure surge index from ABPM (End of optional open-label CPAP phase (daytime visit; nonrandomized, always last))",
+  "description": "Morning blood pressure surge index from ABPM (End of optional open-label CPAP phase (daytime visit; nonrandomized, always last))<br><br>[Search for all 24-hour ambulatory blood pressure variables within this dataset](https://sleepdata.org/datasets/acehearts/variables?search=acehearts_24hr_ambulatory_bp)",
   "type": "numeric",
   "units": "millimeters of mercury (mmHg)",
+  "labels": [
+    "acehearts_24hr_ambulatory_bp"
+  ],
   "forms": [
     "abpm"
-  ],
-  "other": {
-    "labels_edited": null
-  }
+  ]
 }

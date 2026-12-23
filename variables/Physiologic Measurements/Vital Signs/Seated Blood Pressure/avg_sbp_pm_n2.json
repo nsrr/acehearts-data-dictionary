@@ -7,8 +7,5 @@
   "calculation": "REDCap calc: mean of sbp_pm_1, sbp_pm_2",
   "forms": [
     "night_visit_2"
-  ],
-  "other": {
-    "labels_edited": "bp_systolic"
-  }
+  ]
 }

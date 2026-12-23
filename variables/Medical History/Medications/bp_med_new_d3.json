@@ -6,8 +6,5 @@
   "domain": "yesno",
   "forms": [
     "day_visit_3"
-  ],
-  "other": {
-    "labels_edited": null
-  }
+  ]
 }

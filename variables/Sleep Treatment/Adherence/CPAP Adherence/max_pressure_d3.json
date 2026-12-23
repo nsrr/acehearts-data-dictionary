@@ -6,8 +6,5 @@
   "units": "centimeters of water (cmH2O)",
   "forms": [
     "cpap_device"
-  ],
-  "other": {
-    "labels_edited": null
-  }
+  ]
 }

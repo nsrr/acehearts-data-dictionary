@@ -6,8 +6,5 @@
   "domain": "gender",
   "forms": [
     "eligibility_demographics"
-  ],
-  "other": {
-    "labels_edited": null
-  }
+  ]
 }

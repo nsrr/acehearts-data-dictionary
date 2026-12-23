@@ -6,8 +6,5 @@
   "units": "millimoles per liter (mmol/L)",
   "forms": [
     "day_visit_1"
-  ],
-  "other": {
-    "labels_edited": null
-  }
+  ]
 }

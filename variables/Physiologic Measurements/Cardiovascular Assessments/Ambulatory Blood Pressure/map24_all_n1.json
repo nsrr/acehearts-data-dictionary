@@ -1,14 +1,15 @@
 {
   "id": "map24_all_n1",
   "display_name": "24-h mean BP",
-  "description": "24-hour mean blood pressure from device oscillometric output (co-primary outcome, MBP24) (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "description": "24-hour mean blood pressure from device oscillometric output (co-primary outcome, MBP24) (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))<br><br>[Search for all 24-hour mean blood pressure variables (wake and sleep) within this dataset](https://sleepdata.org/datasets/acehearts/variables?search=bp_mean_24h)<br><br>[Search for all 24-hour ambulatory blood pressure variables within this dataset](https://sleepdata.org/datasets/acehearts/variables?search=acehearts_24hr_ambulatory_bp)",
   "type": "numeric",
   "units": "millimeters of mercury (mmHg)",
+  "labels": [
+    "bp_mean_24h",
+    "acehearts_24hr_ambulatory_bp"
+  ],
   "commonly_used": true,
   "forms": [
     "abpm"
-  ],
-  "other": {
-    "labels_edited": null
-  }
+  ]
 }

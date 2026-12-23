@@ -7,8 +7,5 @@
   "calculation": "Coded manually (PI review) from the free-text medication list in the online/phone pre-screening survey; missing = 0",
   "forms": [
     "medication_review"
-  ],
-  "other": {
-    "labels_edited": null
-  }
+  ]
 }

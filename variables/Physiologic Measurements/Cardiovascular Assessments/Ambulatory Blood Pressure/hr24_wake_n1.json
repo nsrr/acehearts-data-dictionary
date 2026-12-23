@@ -1,13 +1,14 @@
 {
   "id": "hr24_wake_n1",
   "display_name": "Wake-period heart rate",
-  "description": "Mean heart rate during the wake period (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "description": "Mean heart rate during the wake period (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))<br><br>[Search for all 24-hour heart rate variables (wake and sleep) within this dataset](https://sleepdata.org/datasets/acehearts/variables?search=heart_rate_24h)<br><br>[Search for all 24-hour ambulatory blood pressure variables within this dataset](https://sleepdata.org/datasets/acehearts/variables?search=acehearts_24hr_ambulatory_bp)",
   "type": "numeric",
   "units": "beats per minute (bpm)",
+  "labels": [
+    "heart_rate_24h",
+    "acehearts_24hr_ambulatory_bp"
+  ],
   "forms": [
     "abpm"
-  ],
-  "other": {
-    "labels_edited": null
-  }
+  ]
 }

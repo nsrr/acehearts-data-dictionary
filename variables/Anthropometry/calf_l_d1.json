@@ -7,8 +7,5 @@
   "calculation": "Renamed (REDCap field mislabeled _n3)",
   "forms": [
     "day_visit_1"
-  ],
-  "other": {
-    "labels_edited": null
-  }
+  ]
 }

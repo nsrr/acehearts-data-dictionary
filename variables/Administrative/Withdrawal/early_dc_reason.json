@@ -6,8 +6,5 @@
   "domain": "early_dc_reason",
   "forms": [
     "study_completion"
-  ],
-  "other": {
-    "labels_edited": null
-  }
+  ]
 }

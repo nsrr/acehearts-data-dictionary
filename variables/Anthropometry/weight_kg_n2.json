@@ -6,8 +6,5 @@
   "units": "kilograms (kg)",
   "forms": [
     "night_visit_2"
-  ],
-  "other": {
-    "labels_edited": null
-  }
+  ]
 }

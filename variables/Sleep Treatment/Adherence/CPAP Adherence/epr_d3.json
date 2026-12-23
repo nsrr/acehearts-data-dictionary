@@ -5,8 +5,5 @@
   "type": "numeric",
   "forms": [
     "cpap_device"
-  ],
-  "other": {
-    "labels_edited": null
-  }
+  ]
 }

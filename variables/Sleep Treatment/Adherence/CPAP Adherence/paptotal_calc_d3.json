@@ -6,8 +6,5 @@
   "units": "minutes per night",
   "forms": [
     "cpap_device"
-  ],
-  "other": {
-    "labels_edited": null
-  }
+  ]
 }

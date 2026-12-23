@@ -7,8 +7,5 @@
   "calculation": "date_n1 minus scheduled start of study drug (scheduling sheet)",
   "forms": [
     "night_visit_1"
-  ],
-  "other": {
-    "labels_edited": null
-  }
+  ]
 }

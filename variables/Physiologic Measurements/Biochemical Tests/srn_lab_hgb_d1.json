@@ -6,8 +6,5 @@
   "units": "grams per deciliter (g/dL)",
   "forms": [
     "day_visit_1"
-  ],
-  "other": {
-    "labels_edited": null
-  }
+  ]
 }

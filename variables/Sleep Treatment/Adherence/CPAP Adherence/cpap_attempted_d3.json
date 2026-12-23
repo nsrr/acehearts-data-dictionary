@@ -6,8 +6,5 @@
   "domain": "yesno",
   "forms": [
     "cpap_device"
-  ],
-  "other": {
-    "labels_edited": null
-  }
+  ]
 }

@@ -3,5 +3,20 @@
     "value": "0",
     "display_name": "Analytic Dataset",
     "description": ""
+  },
+  {
+    "value": "1",
+    "display_name": "Screening (harmonized dataset)",
+    "description": ""
+  },
+  {
+    "value": "2",
+    "display_name": "PSG night 1 (harmonized dataset)",
+    "description": ""
+  },
+  {
+    "value": "3",
+    "display_name": "PSG night 2 (harmonized dataset)",
+    "description": ""
   }
 ]

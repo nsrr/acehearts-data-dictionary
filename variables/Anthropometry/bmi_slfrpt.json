@@ -7,8 +7,5 @@
   "calculation": "REDCap calc from self-reported height and weight in the online/phone pre-screening survey",
   "forms": [
     "eligibility_demographics"
-  ],
-  "other": {
-    "labels_edited": "bmi"
-  }
+  ]
 }

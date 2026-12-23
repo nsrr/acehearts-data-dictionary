@@ -6,8 +6,5 @@
   "units": "kilograms (kg)",
   "forms": [
     "day_visit_1"
-  ],
-  "other": {
-    "labels_edited": null
-  }
+  ]
 }

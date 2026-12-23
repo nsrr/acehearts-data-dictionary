@@ -7,8 +7,5 @@
   "labels": [
     "annotated_sex"
   ],
-  "commonly_used": true,
-  "other": {
-    "labels_edited": null
-  }
+  "commonly_used": true
 }

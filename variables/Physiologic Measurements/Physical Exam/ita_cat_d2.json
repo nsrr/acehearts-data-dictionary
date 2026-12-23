@@ -7,8 +7,5 @@
   "calculation": "Derived: ITA >55 Very light; >41 Light; >28 Intermediate; >10 Tan; >-30 Brown; else Dark",
   "forms": [
     "day_visit_2"
-  ],
-  "other": {
-    "labels_edited": null
-  }
+  ]
 }

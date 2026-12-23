@@ -7,8 +7,5 @@
   "calculation": "Mean of the two readings",
   "forms": [
     "day_visit_3"
-  ],
-  "other": {
-    "labels_edited": null
-  }
+  ]
 }

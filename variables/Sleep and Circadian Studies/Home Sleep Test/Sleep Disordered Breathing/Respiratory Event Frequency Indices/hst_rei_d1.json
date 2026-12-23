@@ -6,8 +6,5 @@
   "units": "number of events per hour",
   "forms": [
     "hst_results"
-  ],
-  "other": {
-    "labels_edited": "ahi3"
-  }
+  ]
 }

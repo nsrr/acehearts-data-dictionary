@@ -7,8 +7,5 @@
   "calculation": "REDCap calc: mean of dbp_am_1_d3, dbp_am_2_d3",
   "forms": [
     "day_visit_3"
-  ],
-  "other": {
-    "labels_edited": "bp_diastolic"
-  }
+  ]
 }

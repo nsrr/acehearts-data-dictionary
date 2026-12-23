@@ -6,8 +6,5 @@
   "units": "minutes per night",
   "forms": [
     "actigraphy"
-  ],
-  "other": {
-    "labels_edited": "AvgDurSp_ib_w7;sleep_duration"
-  }
+  ]
 }

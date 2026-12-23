@@ -6,8 +6,5 @@
   "domain": "likert5",
   "forms": [
     "rcsq_sss"
-  ],
-  "other": {
-    "labels_edited": null
-  }
+  ]
 }

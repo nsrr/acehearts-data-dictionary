@@ -6,8 +6,5 @@
   "units": "number of events per hour",
   "forms": [
     "cpap_device"
-  ],
-  "other": {
-    "labels_edited": null
-  }
+  ]
 }

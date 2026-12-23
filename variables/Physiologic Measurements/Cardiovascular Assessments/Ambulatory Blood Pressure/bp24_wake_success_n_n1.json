@@ -1,13 +1,14 @@
 {
   "id": "bp24_wake_success_n_n1",
   "display_name": "ABPM wake-period successful readings",
-  "description": "Number of successful readings during the wake period (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "description": "Number of successful readings during the wake period (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))<br><br>[Search for all 24-hour blood pressure reading-success variables (wake and sleep) within this dataset](https://sleepdata.org/datasets/acehearts/variables?search=bp_readings_24h)<br><br>[Search for all 24-hour ambulatory blood pressure variables within this dataset](https://sleepdata.org/datasets/acehearts/variables?search=acehearts_24hr_ambulatory_bp)",
   "type": "numeric",
   "units": "counts",
+  "labels": [
+    "bp_readings_24h",
+    "acehearts_24hr_ambulatory_bp"
+  ],
   "forms": [
     "abpm"
-  ],
-  "other": {
-    "labels_edited": null
-  }
+  ]
 }

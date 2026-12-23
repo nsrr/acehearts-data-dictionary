@@ -7,8 +7,5 @@
   "labels": [
     "smoking"
   ],
-  "commonly_used": true,
-  "other": {
-    "labels_edited": null
-  }
+  "commonly_used": true
 }

@@ -7,8 +7,5 @@
   "commonly_used": true,
   "forms": [
     "eligibility_demographics"
-  ],
-  "other": {
-    "labels_edited": "race"
-  }
+  ]
 }

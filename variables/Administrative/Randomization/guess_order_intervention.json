@@ -6,8 +6,5 @@
   "domain": "guess_order",
   "forms": [
     "study_drug_order"
-  ],
-  "other": {
-    "labels_edited": null
-  }
+  ]
 }

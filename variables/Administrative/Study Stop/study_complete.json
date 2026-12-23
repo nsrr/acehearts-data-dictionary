@@ -6,8 +6,5 @@
   "domain": "yesno",
   "forms": [
     "study_completion"
-  ],
-  "other": {
-    "labels_edited": null
-  }
+  ]
 }

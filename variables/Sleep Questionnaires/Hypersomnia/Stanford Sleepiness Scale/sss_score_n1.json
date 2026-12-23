@@ -5,12 +5,11 @@
   "type": "choices",
   "domain": "sss",
   "labels": [
-    "sss_total"
+    "sss_total",
+    "sss",
+    "subjective_sleepiness"
   ],
   "forms": [
     "rcsq_sss"
-  ],
-  "other": {
-    "labels_edited": "sss_total;subjective_sleepiness"
-  }
+  ]
 }

@@ -1,13 +1,14 @@
 {
   "id": "sbp24_wake_n1",
   "display_name": "Wake-period systolic BP",
-  "description": "Mean systolic BP during the wake period (06:00-22:00) (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "description": "Mean systolic BP during the wake period (06:00-22:00) (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))<br><br>[Search for all 24-hour systolic blood pressure variables (wake and sleep) within this dataset](https://sleepdata.org/datasets/acehearts/variables?search=bp_systolic_24h)<br><br>[Search for all 24-hour ambulatory blood pressure variables within this dataset](https://sleepdata.org/datasets/acehearts/variables?search=acehearts_24hr_ambulatory_bp)",
   "type": "numeric",
   "units": "millimeters of mercury (mmHg)",
+  "labels": [
+    "bp_systolic_24h",
+    "acehearts_24hr_ambulatory_bp"
+  ],
   "forms": [
     "abpm"
-  ],
-  "other": {
-    "labels_edited": null
-  }
+  ]
 }

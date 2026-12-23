@@ -6,8 +6,5 @@
   "units": "days",
   "forms": [
     "cpap_device"
-  ],
-  "other": {
-    "labels_edited": null
-  }
+  ]
 }

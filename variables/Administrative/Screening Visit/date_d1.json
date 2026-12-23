@@ -7,8 +7,5 @@
   "calculation": "Converted to days since this visit (=0); time of day removed",
   "forms": [
     "day_visit_1"
-  ],
-  "other": {
-    "labels_edited": null
-  }
+  ]
 }

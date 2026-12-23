@@ -7,8 +7,5 @@
   "calculation": "Mean of the two readings",
   "forms": [
     "night_visit_2"
-  ],
-  "other": {
-    "labels_edited": null
-  }
+  ]
 }

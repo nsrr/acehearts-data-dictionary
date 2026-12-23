@@ -6,8 +6,5 @@
   "units": "percent (%)",
   "forms": [
     "hst_results"
-  ],
-  "other": {
-    "labels_edited": "pctlt80;pctdurrd_salt80"
-  }
+  ]
 }

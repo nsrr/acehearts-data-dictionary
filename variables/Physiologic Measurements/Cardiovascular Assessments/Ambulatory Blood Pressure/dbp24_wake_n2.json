@@ -1,13 +1,14 @@
 {
   "id": "dbp24_wake_n2",
   "display_name": "Wake-period diastolic BP",
-  "description": "Mean diastolic BP during the wake period (End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))",
+  "description": "Mean diastolic BP during the wake period (End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))<br><br>[Search for all 24-hour diastolic blood pressure variables (wake and sleep) within this dataset](https://sleepdata.org/datasets/acehearts/variables?search=bp_diastolic_24h)<br><br>[Search for all 24-hour ambulatory blood pressure variables within this dataset](https://sleepdata.org/datasets/acehearts/variables?search=acehearts_24hr_ambulatory_bp)",
   "type": "numeric",
   "units": "millimeters of mercury (mmHg)",
+  "labels": [
+    "bp_diastolic_24h",
+    "acehearts_24hr_ambulatory_bp"
+  ],
   "forms": [
     "abpm"
-  ],
-  "other": {
-    "labels_edited": null
-  }
+  ]
 }
