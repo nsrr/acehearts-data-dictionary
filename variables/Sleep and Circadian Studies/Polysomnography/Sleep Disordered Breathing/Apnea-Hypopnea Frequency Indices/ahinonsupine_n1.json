@@ -1,7 +1,7 @@
 {
   "id": "ahinonsupine_n1",
   "display_name": "Apnea-Hypopnea Index (Non-Supine): (All apneas + hypopneas with >= 30% flow reduction and with >= 3% oxygen desaturation or with arousal) / hour of sleep in non-supine position from type I polysomnography",
-  "description": "AHI during non-supine sleep (3% or arousal criterion); computed by PUPbeta from the manually scored PSG (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))<br><br>Hypopneas were scored as >=30% reduction in nasal pressure (or alternative sensor) for >=10 seconds with >=3% oxygen desaturation or arousal.",
+  "description": "AHI during non-supine sleep (3% or arousal criterion); computed by PUPbeta from the manually scored PSG (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
   "type": "numeric",
   "units": "number of events per hour",
   "calculation": "Computed by PUPbeta (frozen version 2025-06-27) from the manually scored (Noxturnal) PSG; not a REDCap field",

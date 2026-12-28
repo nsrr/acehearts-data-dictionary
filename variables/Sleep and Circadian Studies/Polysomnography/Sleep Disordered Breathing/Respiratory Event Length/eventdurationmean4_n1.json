@@ -1,7 +1,7 @@
 {
   "id": "eventdurationmean4_n1",
   "display_name": "Average duration of apneas and hypopneas: (All apneas with no oxygen desaturation threshold used and with or without arousal + hypopneas with >= 30% flow reduction and with >= 4% oxygen desaturation and with or without arousal) from type I polysomnography",
-  "description": "Mean duration of scored apneas/hypopneas (4% criterion); computed by PUPbeta from the manually scored PSG (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))<br><br>Hypopneas were scored as >=30% reduction in nasal pressure (or alternative sensor) for >=10 seconds with >=4% oxygen desaturation.",
+  "description": "Mean duration of scored apneas/hypopneas (4% criterion); computed by PUPbeta from the manually scored PSG (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
   "type": "numeric",
   "units": "seconds (s)",
   "calculation": "Computed by PUPbeta (frozen version 2025-06-27) from the manually scored (Noxturnal) PSG; not a REDCap field",

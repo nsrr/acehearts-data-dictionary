@@ -1,7 +1,7 @@
 {
   "id": "ahinrem4_n2",
   "display_name": "Apnea-Hypopnea Index (NREM): (All apneas + hypopneas with >= 30% flow reduction and with >= 4% oxygen desaturation and with or without arousal) / hour of NREM sleep from type I polysomnography",
-  "description": "AHI during NREM sleep (4% criterion); computed by PUPbeta from the manually scored PSG (End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))<br><br>Hypopneas were scored as >=30% reduction in nasal pressure (or alternative sensor) for >=10 seconds with >=4% oxygen desaturation. For the 12 earliest recordings, the >=4% criterion was derived by PUPbeta from the oximetry signal rather than from a separate scoring tag.",
+  "description": "AHI during NREM sleep (4% criterion); computed by PUPbeta from the manually scored PSG (End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))",
   "type": "numeric",
   "units": "number of events per hour",
   "calculation": "Computed by PUPbeta (frozen version 2025-06-27) from the manually scored (Noxturnal) PSG; not a REDCap field",
