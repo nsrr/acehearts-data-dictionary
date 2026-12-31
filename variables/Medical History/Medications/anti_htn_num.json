@@ -4,7 +4,6 @@
   "description": "Number of antihypertensive medication classes coded from the pre-screening medication list",
   "type": "integer",
   "units": "counts",
-  "calculation": "Count of antihypertensive classes, coded manually from the free-text medication list",
   "forms": [
     "medication_review"
   ]

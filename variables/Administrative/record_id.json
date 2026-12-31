@@ -3,7 +3,6 @@
   "display_name": "Participant ID",
   "description": "Coded study participant identifier (AM####). Not linkable to any external identifier.",
   "type": "identifier",
-  "calculation": "Coded study ID assigned at screening",
   "commonly_used": true,
   "forms": [
     "eligibility_demographics"

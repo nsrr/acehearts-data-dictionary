@@ -1,10 +1,9 @@
 {
   "id": "pvt_mean_fastest10_n1",
   "display_name": "PVT fastest 10% RT",
-  "description": "PVT mean of the fastest 10% of reaction times (assessed the morning after the PSG; End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "description": "PVT mean of the fastest 10% of reaction times (assessed the morning after the PSG; End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm)). Computed from raw PVT output files following Basner & Dinges [Sleep 2011;34:581-91; PMID 21532951](https://pubmed.ncbi.nlm.nih.gov/21532951/): lapses = reaction times >=500 ms; lapses retained in reaction-time metrics",
   "type": "numeric",
   "units": "milliseconds (ms)",
-  "calculation": "Computed from raw PVT output files following Basner & Dinges (Sleep 2011;34:581-91; PMID 21532951): lapses = reaction times >=500 ms; lapses retained in reaction-time metrics",
   "forms": [
     "pvt_file"
   ]

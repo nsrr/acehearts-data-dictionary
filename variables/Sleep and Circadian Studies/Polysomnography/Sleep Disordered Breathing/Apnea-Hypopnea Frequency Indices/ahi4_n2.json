@@ -1,10 +1,9 @@
 {
   "id": "ahi4_n2",
   "display_name": "Apnea-Hypopnea Index: (All apneas with no oxygen desaturation threshold used and with or without arousal + hypopneas with >= 30% flow reduction and with >= 4% oxygen desaturation and with or without arousal) / hour of sleep from type I polysomnography",
-  "description": "Apnea-hypopnea index using >=4% desaturation hypopnea criterion; computed by PUPbeta from the manually scored PSG (End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))",
+  "description": "Apnea-hypopnea index using >=4% desaturation hypopnea criterion; computed by PUPbeta (frozen version 2025-06-27) from the manually scored (Noxturnal) PSG (End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))",
   "type": "numeric",
   "units": "number of events per hour",
-  "calculation": "Computed by PUPbeta (frozen version 2025-06-27) from the manually scored (Noxturnal) PSG; not a REDCap field",
   "labels": [
     "ahi4",
     "ahi_ap0uhp3x4u_f1t1",

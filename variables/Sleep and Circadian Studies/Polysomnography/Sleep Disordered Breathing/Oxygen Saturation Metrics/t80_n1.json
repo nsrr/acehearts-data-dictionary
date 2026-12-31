@@ -1,10 +1,9 @@
 {
   "id": "t80_n1",
-  "display_name": "Time SpO2<80% from type I polysomnography",
-  "description": "Percentage of total sleep time with SpO2 <80%; computed by PUPbeta from the manually scored PSG (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "display_name": "Percent of time SpO2<80% from type I polysomnography",
+  "description": "Percentage of total sleep time with SpO2 <80%; computed by PUPbeta (frozen version 2025-06-27) from the manually scored (Noxturnal) PSG (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
   "type": "numeric",
   "units": "percent (%)",
-  "calculation": "Computed by PUPbeta (frozen version 2025-06-27) from the manually scored (Noxturnal) PSG; not a REDCap field",
   "labels": [
     "pctlt80",
     "pctdursp_salt80_f1t1"

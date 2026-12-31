@@ -1,10 +1,9 @@
 {
   "id": "vactive_n_n1",
   "display_name": "Vactive - n windows from type I polysomnography",
-  "description": "Number of analysis windows/breaths contributing to the vactive estimate (PUPbeta)",
+  "description": "Number of analysis windows/breaths contributing to the vactive estimate (PUPbeta). Estimated by PUPbeta (frozen version 2025-06-27) from the NREM portion of the manually scored (Noxturnal) PSG.",
   "type": "integer",
   "units": "counts",
-  "calculation": "Estimated by PUPbeta (frozen version 2025-06-27) from the NREM portion of the manually scored (Noxturnal) PSG; not a REDCap field",
   "forms": [
     "psg_endotype_file"
   ]

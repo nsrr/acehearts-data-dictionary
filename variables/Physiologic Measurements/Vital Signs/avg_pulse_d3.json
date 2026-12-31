@@ -1,10 +1,9 @@
 {
   "id": "avg_pulse_d3",
   "display_name": "Resting heart rate",
-  "description": "Mean of seated resting heart rate measurements (End of optional open-label CPAP phase (daytime visit; nonrandomized, always last))",
+  "description": "Mean of seated resting heart rate measurements (End of optional open-label CPAP phase (daytime visit; nonrandomized, always last)). Mean of the two readings",
   "type": "numeric",
   "units": "beats per minute (bpm)",
-  "calculation": "Mean of the two readings",
   "forms": [
     "day_visit_3"
   ]

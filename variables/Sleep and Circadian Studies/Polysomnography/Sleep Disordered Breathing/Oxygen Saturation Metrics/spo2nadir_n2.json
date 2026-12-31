@@ -1,10 +1,9 @@
 {
   "id": "spo2nadir_n2",
   "display_name": "SpO2 nadir from type I polysomnography",
-  "description": "Minimum oxygen saturation during sleep; computed by PUPbeta from the manually scored PSG (End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))",
+  "description": "Minimum oxygen saturation during sleep; computed by PUPbeta (frozen version 2025-06-27) from the manually scored (Noxturnal) PSG (End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))",
   "type": "numeric",
   "units": "percent (%)",
-  "calculation": "Computed by PUPbeta (frozen version 2025-06-27) from the manually scored (Noxturnal) PSG; not a REDCap field",
   "labels": [
     "minlvlsa_f1t1"
   ],

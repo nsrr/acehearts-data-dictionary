@@ -1,10 +1,9 @@
 {
   "id": "ahirem_n1",
   "display_name": "Apnea-Hypopnea Index (REM): (All apneas with no oxygen desaturation threshold used and with or without arousal + hypopneas with >= 30% flow reduction and with >= 3% oxygen desaturation or with arousal) / hour of REM sleep from type I polysomnography",
-  "description": "AHI during REM sleep (3% or arousal criterion); computed by PUPbeta from the manually scored PSG (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "description": "AHI during REM sleep (3% or arousal criterion); computed by PUPbeta (frozen version 2025-06-27) from the manually scored (Noxturnal) PSG (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
   "type": "numeric",
   "units": "number of events per hour",
-  "calculation": "Computed by PUPbeta (frozen version 2025-06-27) from the manually scored (Noxturnal) PSG; not a REDCap field",
   "labels": [
     "ahi_sr_ap0uhp3x3r_f1t1"
   ],

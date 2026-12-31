@@ -4,7 +4,7 @@
   "description": "Mean office diastolic BP, morning after the overnight visit (End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm))",
   "type": "numeric",
   "units": "millimeters of mercury (mmHg)",
-  "calculation": "REDCap calc: mean of dbp_am_1, dbp_am_2",
+  "calculation": "(dbp_am_1 + dbp_am_2) / 2",
   "forms": [
     "night_visit_2"
   ]

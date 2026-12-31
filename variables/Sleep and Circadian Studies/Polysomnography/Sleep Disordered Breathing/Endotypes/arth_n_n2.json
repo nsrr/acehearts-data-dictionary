@@ -1,10 +1,9 @@
 {
   "id": "arth_n_n2",
   "display_name": "Arousal threshold - n windows from type I polysomnography",
-  "description": "Number of analysis windows/breaths contributing to the arth estimate (PUPbeta)",
+  "description": "Number of analysis windows/breaths contributing to the arth estimate (PUPbeta). Estimated by PUPbeta (frozen version 2025-06-27) from the NREM portion of the manually scored (Noxturnal) PSG.",
   "type": "integer",
   "units": "counts",
-  "calculation": "Estimated by PUPbeta (frozen version 2025-06-27) from the NREM portion of the manually scored (Noxturnal) PSG; not a REDCap field",
   "forms": [
     "psg_endotype_file"
   ]

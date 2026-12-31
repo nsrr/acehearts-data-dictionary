@@ -1,10 +1,9 @@
 {
   "id": "avg_pulse_pm_n1",
   "display_name": "Evening resting heart rate",
-  "description": "Mean resting heart rate, evening of the overnight visit (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm))",
+  "description": "Mean resting heart rate, evening of the overnight visit (End of treatment period 1 (overnight laboratory visit 1; treatment = first element of rand_arm)). Mean of the two readings",
   "type": "numeric",
   "units": "beats per minute (bpm)",
-  "calculation": "Mean of the two readings",
   "forms": [
     "night_visit_1"
   ]

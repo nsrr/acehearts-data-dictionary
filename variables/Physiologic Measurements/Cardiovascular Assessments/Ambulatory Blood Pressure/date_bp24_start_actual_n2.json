@@ -4,7 +4,6 @@
   "description": "Actual start date of the 24-hour ambulatory blood pressure recording (End of treatment period 2 (overnight laboratory visit 2; treatment = second element of rand_arm)). Expressed as days since the screening visit (date_d1 = 0); calendar dates removed for de-identification.<br><br>[Search for all 24-hour ambulatory blood pressure variables within this dataset](https://sleepdata.org/datasets/acehearts/variables?search=acehearts_24hr_ambulatory_bp)",
   "type": "integer",
   "units": "days from index date",
-  "calculation": "converted to days since date_d1; time removed",
   "labels": [
     "acehearts_24hr_ambulatory_bp"
   ],
